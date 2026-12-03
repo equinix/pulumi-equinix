@@ -27201,7 +27201,7 @@
                 },
                 "metricsEnabled": {
                     "type": "boolean",
-                    "description": "Boolean value indicating enablement of metrics for this asset stream attachment\n"
+                    "description": "Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.\n"
                 },
                 "streamId": {
                     "type": "string",
@@ -27240,7 +27240,7 @@
                 },
                 "metricsEnabled": {
                     "type": "boolean",
-                    "description": "Boolean value indicating enablement of metrics for this asset stream attachment\n"
+                    "description": "Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.\n"
                 },
                 "streamId": {
                     "type": "string",
@@ -27276,7 +27276,7 @@
                     },
                     "metricsEnabled": {
                         "type": "boolean",
-                        "description": "Boolean value indicating enablement of metrics for this asset stream attachment\n"
+                        "description": "Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.\n"
                     },
                     "streamId": {
                         "type": "string",
