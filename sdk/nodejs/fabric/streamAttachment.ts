@@ -72,7 +72,7 @@ export class StreamAttachment extends pulumi.CustomResource {
      */
     declare public /*out*/ readonly href: pulumi.Output<string>;
     /**
-     * Boolean value indicating enablement of metrics for this asset stream attachment
+     * Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      */
     declare public readonly metricsEnabled: pulumi.Output<boolean>;
     /**
@@ -158,7 +158,7 @@ export interface StreamAttachmentState {
      */
     href?: pulumi.Input<string | undefined>;
     /**
-     * Boolean value indicating enablement of metrics for this asset stream attachment
+     * Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      */
     metricsEnabled?: pulumi.Input<boolean | undefined>;
     /**
@@ -189,7 +189,7 @@ export interface StreamAttachmentArgs {
      */
     assetId: pulumi.Input<string>;
     /**
-     * Boolean value indicating enablement of metrics for this asset stream attachment
+     * Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      */
     metricsEnabled?: pulumi.Input<boolean | undefined>;
     /**

@@ -64,7 +64,7 @@ namespace Pulumi.Equinix.Fabric
         public Output<string> Href { get; private set; } = null!;
 
         /// <summary>
-        /// Boolean value indicating enablement of metrics for this asset stream attachment
+        /// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         /// </summary>
         [Output("metricsEnabled")]
         public Output<bool> MetricsEnabled { get; private set; } = null!;
@@ -150,7 +150,7 @@ namespace Pulumi.Equinix.Fabric
         public Input<string> AssetId { get; set; } = null!;
 
         /// <summary>
-        /// Boolean value indicating enablement of metrics for this asset stream attachment
+        /// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         /// </summary>
         [Input("metricsEnabled")]
         public Input<bool>? MetricsEnabled { get; set; }
@@ -197,7 +197,7 @@ namespace Pulumi.Equinix.Fabric
         public Input<string>? Href { get; set; }
 
         /// <summary>
-        /// Boolean value indicating enablement of metrics for this asset stream attachment
+        /// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         /// </summary>
         [Input("metricsEnabled")]
         public Input<bool>? MetricsEnabled { get; set; }
