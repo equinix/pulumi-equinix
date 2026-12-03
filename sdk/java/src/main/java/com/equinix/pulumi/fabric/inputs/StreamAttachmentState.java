@@ -78,14 +78,14 @@ public final class StreamAttachmentState extends com.pulumi.resources.ResourceAr
     }
 
     /**
-     * Boolean value indicating enablement of metrics for this asset stream attachment
+     * Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      * 
      */
     @Import(name="metricsEnabled")
     private @Nullable Output<Boolean> metricsEnabled;
 
     /**
-     * @return Boolean value indicating enablement of metrics for this asset stream attachment
+     * @return Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      * 
      */
     public Optional<Output<Boolean>> metricsEnabled() {
@@ -261,7 +261,7 @@ public final class StreamAttachmentState extends com.pulumi.resources.ResourceAr
         }
 
         /**
-         * @param metricsEnabled Boolean value indicating enablement of metrics for this asset stream attachment
+         * @param metricsEnabled Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
          * 
          * @return builder
          * 
@@ -272,7 +272,7 @@ public final class StreamAttachmentState extends com.pulumi.resources.ResourceAr
         }
 
         /**
-         * @param metricsEnabled Boolean value indicating enablement of metrics for this asset stream attachment
+         * @param metricsEnabled Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
          * 
          * @return builder
          * 

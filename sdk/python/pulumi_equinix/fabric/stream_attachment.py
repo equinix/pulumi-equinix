@@ -32,7 +32,7 @@ class StreamAttachmentArgs:
         :param pulumi.Input[_builtins.str] asset: Equinix defined asset category. Matches the product name the asset is a part of
         :param pulumi.Input[_builtins.str] asset_id: Equinix defined UUID of the asset being attached to the stream
         :param pulumi.Input[_builtins.str] stream_id: UUID of the stream that is the target of this asset attachment
-        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment
+        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         """
         pulumi.set(__self__, "asset", asset)
         pulumi.set(__self__, "asset_id", asset_id)
@@ -82,7 +82,7 @@ class StreamAttachmentArgs:
     @pulumi.getter(name="metricsEnabled")
     def metrics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
-        Boolean value indicating enablement of metrics for this asset stream attachment
+        Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         """
         return pulumi.get(self, "metrics_enabled")
 
@@ -119,7 +119,7 @@ class _StreamAttachmentState:
         :param pulumi.Input[_builtins.str] asset_id: Equinix defined UUID of the asset being attached to the stream
         :param pulumi.Input[_builtins.str] attachment_status: Value representing status for the stream attachment
         :param pulumi.Input[_builtins.str] href: Equinix auto generated URI to the stream attachment in Equinix Portal
-        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment
+        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         :param pulumi.Input[_builtins.str] stream_id: UUID of the stream that is the target of this asset attachment
         :param pulumi.Input[_builtins.str] type: Equinix defined type for the asset stream attachment
         :param pulumi.Input[_builtins.str] uuid: Equinix-assigned unique id for the stream attachment
@@ -195,7 +195,7 @@ class _StreamAttachmentState:
     @pulumi.getter(name="metricsEnabled")
     def metrics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
-        Boolean value indicating enablement of metrics for this asset stream attachment
+        Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         """
         return pulumi.get(self, "metrics_enabled")
 
@@ -285,7 +285,7 @@ class StreamAttachment(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] asset: Equinix defined asset category. Matches the product name the asset is a part of
         :param pulumi.Input[_builtins.str] asset_id: Equinix defined UUID of the asset being attached to the stream
-        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment
+        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         :param pulumi.Input[_builtins.str] stream_id: UUID of the stream that is the target of this asset attachment
         """
         ...
@@ -388,7 +388,7 @@ class StreamAttachment(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] asset_id: Equinix defined UUID of the asset being attached to the stream
         :param pulumi.Input[_builtins.str] attachment_status: Value representing status for the stream attachment
         :param pulumi.Input[_builtins.str] href: Equinix auto generated URI to the stream attachment in Equinix Portal
-        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment
+        :param pulumi.Input[_builtins.bool] metrics_enabled: Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         :param pulumi.Input[_builtins.str] stream_id: UUID of the stream that is the target of this asset attachment
         :param pulumi.Input[_builtins.str] type: Equinix defined type for the asset stream attachment
         :param pulumi.Input[_builtins.str] uuid: Equinix-assigned unique id for the stream attachment
@@ -444,7 +444,7 @@ class StreamAttachment(pulumi.CustomResource):
     @pulumi.getter(name="metricsEnabled")
     def metrics_enabled(self) -> pulumi.Output[_builtins.bool]:
         """
-        Boolean value indicating enablement of metrics for this asset stream attachment
+        Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
         """
         return pulumi.get(self, "metrics_enabled")
 

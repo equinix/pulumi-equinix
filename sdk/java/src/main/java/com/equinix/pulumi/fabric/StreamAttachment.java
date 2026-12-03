@@ -118,14 +118,14 @@ public class StreamAttachment extends com.pulumi.resources.CustomResource {
         return this.href;
     }
     /**
-     * Boolean value indicating enablement of metrics for this asset stream attachment
+     * Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      * 
      */
     @Export(name="metricsEnabled", refs={Boolean.class}, tree="[0]")
     private Output<Boolean> metricsEnabled;
 
     /**
-     * @return Boolean value indicating enablement of metrics for this asset stream attachment
+     * @return Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
      * 
      */
     public Output<Boolean> metricsEnabled() {

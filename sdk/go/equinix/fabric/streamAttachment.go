@@ -57,7 +57,7 @@ type StreamAttachment struct {
 	AttachmentStatus pulumi.StringOutput `pulumi:"attachmentStatus"`
 	// Equinix auto generated URI to the stream attachment in Equinix Portal
 	Href pulumi.StringOutput `pulumi:"href"`
-	// Boolean value indicating enablement of metrics for this asset stream attachment
+	// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 	MetricsEnabled pulumi.BoolOutput `pulumi:"metricsEnabled"`
 	// UUID of the stream that is the target of this asset attachment
 	StreamId pulumi.StringOutput               `pulumi:"streamId"`
@@ -115,7 +115,7 @@ type streamAttachmentState struct {
 	AttachmentStatus *string `pulumi:"attachmentStatus"`
 	// Equinix auto generated URI to the stream attachment in Equinix Portal
 	Href *string `pulumi:"href"`
-	// Boolean value indicating enablement of metrics for this asset stream attachment
+	// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 	MetricsEnabled *bool `pulumi:"metricsEnabled"`
 	// UUID of the stream that is the target of this asset attachment
 	StreamId *string                   `pulumi:"streamId"`
@@ -135,7 +135,7 @@ type StreamAttachmentState struct {
 	AttachmentStatus pulumi.StringPtrInput
 	// Equinix auto generated URI to the stream attachment in Equinix Portal
 	Href pulumi.StringPtrInput
-	// Boolean value indicating enablement of metrics for this asset stream attachment
+	// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 	MetricsEnabled pulumi.BoolPtrInput
 	// UUID of the stream that is the target of this asset attachment
 	StreamId pulumi.StringPtrInput
@@ -155,7 +155,7 @@ type streamAttachmentArgs struct {
 	Asset string `pulumi:"asset"`
 	// Equinix defined UUID of the asset being attached to the stream
 	AssetId string `pulumi:"assetId"`
-	// Boolean value indicating enablement of metrics for this asset stream attachment
+	// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 	MetricsEnabled *bool `pulumi:"metricsEnabled"`
 	// UUID of the stream that is the target of this asset attachment
 	StreamId string                    `pulumi:"streamId"`
@@ -168,7 +168,7 @@ type StreamAttachmentArgs struct {
 	Asset pulumi.StringInput
 	// Equinix defined UUID of the asset being attached to the stream
 	AssetId pulumi.StringInput
-	// Boolean value indicating enablement of metrics for this asset stream attachment
+	// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 	MetricsEnabled pulumi.BoolPtrInput
 	// UUID of the stream that is the target of this asset attachment
 	StreamId pulumi.StringInput
@@ -282,7 +282,7 @@ func (o StreamAttachmentOutput) Href() pulumi.StringOutput {
 	return o.ApplyT(func(v *StreamAttachment) pulumi.StringOutput { return v.Href }).(pulumi.StringOutput)
 }
 
-// Boolean value indicating enablement of metrics for this asset stream attachment
+// Boolean value indicating enablement of metrics for this asset stream attachment. Not supported for projects or organizations; will always be false for those asset types.
 func (o StreamAttachmentOutput) MetricsEnabled() pulumi.BoolOutput {
 	return o.ApplyT(func(v *StreamAttachment) pulumi.BoolOutput { return v.MetricsEnabled }).(pulumi.BoolOutput)
 }
