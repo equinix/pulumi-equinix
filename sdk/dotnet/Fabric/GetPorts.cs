@@ -163,6 +163,7 @@ namespace Pulumi.Equinix.Fabric
         /// (Deprecated) Use 'filter' instead.
         /// </summary>
         [Input("filter")]
+        [Obsolete(@"Use 'filter' instead.")]
         public Inputs.GetPortsFilterArgs? Filter { get; set; }
 
         [Input("filters")]
@@ -189,6 +190,7 @@ namespace Pulumi.Equinix.Fabric
         /// (Deprecated) Use 'filter' instead.
         /// </summary>
         [Input("filter")]
+        [Obsolete(@"Use 'filter' instead.")]
         public Input<Inputs.GetPortsFilterInputArgs>? Filter { get; set; }
 
         [Input("filters")]
@@ -220,6 +222,7 @@ namespace Pulumi.Equinix.Fabric
         /// <summary>
         /// (Deprecated) Use 'filter' instead.
         /// </summary>
+        [Obsolete(@"Use 'filter' instead.")]
         public readonly Outputs.GetPortsFilterResult? Filter;
         /// <summary>
         /// List of filter objects for SearchPorts API. Each filter must have property, operator, and value.
@@ -241,7 +244,9 @@ namespace Pulumi.Equinix.Fabric
             string id)
         {
             Data = data;
+#pragma warning disable CS0618
             Filter = filter;
+#pragma warning restore CS0618
             Filters = filters;
             Id = id;
         }

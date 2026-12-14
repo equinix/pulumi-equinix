@@ -429,6 +429,36 @@ class RouteFilter(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return RouteFilter(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            change_logs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RouteFilterChangeLogArgs', 'RouteFilterChangeLogArgsDict', 'outputs.RouteFilterChangeLog']]]]] = None,
+            changes: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RouteFilterChangeArgs', 'RouteFilterChangeArgsDict', 'outputs.RouteFilterChange']]]]] = None,
+            connections_count: pulumi.Input[Optional[_builtins.int]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            not_matched_rule_action: pulumi.Input[Optional[_builtins.str]] = None,
+            project: pulumi.Input[Optional[Union['RouteFilterProjectArgs', 'RouteFilterProjectArgsDict', 'outputs.RouteFilterProject']]] = None,
+            rules_count: pulumi.Input[Optional[_builtins.int]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["changeLogs"] = change_logs
+        __props__["changes"] = changes
+        __props__["connectionsCount"] = connections_count
+        __props__["description"] = description
+        __props__["href"] = href
+        __props__["name"] = name
+        __props__["notMatchedRuleAction"] = not_matched_rule_action
+        __props__["project"] = project
+        __props__["rulesCount"] = rules_count
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/routeFilter:RouteFilter', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="changeLogs")
     def change_logs(self) -> pulumi.Output[Sequence['outputs.RouteFilterChangeLog']]:

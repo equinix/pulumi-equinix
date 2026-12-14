@@ -37,29 +37,23 @@ namespace Pulumi.Equinix.Fabric
         ///     {
         ///         ["id"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Id),
         ///         ["name"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Name),
-        ///         ["accountNumber"] = .Select(account =&gt; 
-        ///         {
+        ///         ["accountNumber"] = .Select(account =&gt; {
         ///             return account.AccountNumber;
         ///         }).ToList(),
         ///         ["equinixAsn"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.EquinixAsn),
-        ///         ["metroCode"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroCode"] = .Select(location =&gt; {
         ///             return location.MetroCode;
         ///         }).ToList(),
-        ///         ["metroName"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroName"] = .Select(location =&gt; {
         ///             return location.MetroName;
         ///         }).ToList(),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
-        ///         ["packageCode"] = .Select(package =&gt; 
-        ///         {
+        ///         ["packageCode"] = .Select(package =&gt; {
         ///             return package.Code;
         ///         }).ToList(),
-        ///         ["projectId"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectId"] = .Select(project =&gt; {
         ///             return project.ProjectId;
         ///         }).ToList(),
         ///         ["type"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Type),
@@ -96,29 +90,23 @@ namespace Pulumi.Equinix.Fabric
         ///     {
         ///         ["id"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Id),
         ///         ["name"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Name),
-        ///         ["accountNumber"] = .Select(account =&gt; 
-        ///         {
+        ///         ["accountNumber"] = .Select(account =&gt; {
         ///             return account.AccountNumber;
         ///         }).ToList(),
         ///         ["equinixAsn"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.EquinixAsn),
-        ///         ["metroCode"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroCode"] = .Select(location =&gt; {
         ///             return location.MetroCode;
         ///         }).ToList(),
-        ///         ["metroName"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroName"] = .Select(location =&gt; {
         ///             return location.MetroName;
         ///         }).ToList(),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
-        ///         ["packageCode"] = .Select(package =&gt; 
-        ///         {
+        ///         ["packageCode"] = .Select(package =&gt; {
         ///             return package.Code;
         ///         }).ToList(),
-        ///         ["projectId"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectId"] = .Select(project =&gt; {
         ///             return project.ProjectId;
         ///         }).ToList(),
         ///         ["type"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Type),
@@ -155,29 +143,23 @@ namespace Pulumi.Equinix.Fabric
         ///     {
         ///         ["id"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Id),
         ///         ["name"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Name),
-        ///         ["accountNumber"] = .Select(account =&gt; 
-        ///         {
+        ///         ["accountNumber"] = .Select(account =&gt; {
         ///             return account.AccountNumber;
         ///         }).ToList(),
         ///         ["equinixAsn"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.EquinixAsn),
-        ///         ["metroCode"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroCode"] = .Select(location =&gt; {
         ///             return location.MetroCode;
         ///         }).ToList(),
-        ///         ["metroName"] = .Select(location =&gt; 
-        ///         {
+        ///         ["metroName"] = .Select(location =&gt; {
         ///             return location.MetroName;
         ///         }).ToList(),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
-        ///         ["packageCode"] = .Select(package =&gt; 
-        ///         {
+        ///         ["packageCode"] = .Select(package =&gt; {
         ///             return package.Code;
         ///         }).ToList(),
-        ///         ["projectId"] = .Select(project =&gt; 
-        ///         {
+        ///         ["projectId"] = .Select(project =&gt; {
         ///             return project.ProjectId;
         ///         }).ToList(),
         ///         ["type"] = cloudRouterDataName.Apply(getCloudRouterResult =&gt; getCloudRouterResult.Type),

@@ -12,7 +12,7 @@ namespace Pulumi.Equinix.Fabric
     public static class GetConnection
     {
         /// <summary>
-        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID 
+        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID
         /// 
         /// Additional documentation:
         /// * Getting Started: https://docs.equinix.com/api-catalog/fabricv4/
@@ -22,7 +22,7 @@ namespace Pulumi.Equinix.Fabric
             => global::Pulumi.Deployment.Instance.InvokeAsync<GetConnectionResult>("equinix:fabric/getConnection:getConnection", args ?? new GetConnectionArgs(), options.WithDefaults());
 
         /// <summary>
-        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID 
+        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID
         /// 
         /// Additional documentation:
         /// * Getting Started: https://docs.equinix.com/api-catalog/fabricv4/
@@ -32,7 +32,7 @@ namespace Pulumi.Equinix.Fabric
             => global::Pulumi.Deployment.Instance.Invoke<GetConnectionResult>("equinix:fabric/getConnection:getConnection", args ?? new GetConnectionInvokeArgs(), options.WithDefaults());
 
         /// <summary>
-        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID 
+        /// Fabric V4 API compatible data resource that allow user to fetch connection for a given UUID
         /// 
         /// Additional documentation:
         /// * Getting Started: https://docs.equinix.com/api-catalog/fabricv4/

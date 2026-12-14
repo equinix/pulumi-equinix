@@ -203,6 +203,18 @@ def get_route_aggregation(route_aggregation_id: Optional[_builtins.str] = None,
 
     ## Example Usage
 
+    ```python
+    import pulumi
+    import pulumi_equinix as equinix
+
+    ra_policy = equinix.fabric.get_route_aggregation(uuid="<uuid_of_route_aggregation>")
+    pulumi.export("id", ra_policy.id)
+    pulumi.export("type", ra_policy.type)
+    pulumi.export("state", ra_policy.state)
+    pulumi.export("connectionsCount", ra_policy.connections_count)
+    pulumi.export("rulesCount", ra_policy.rules_count)
+    ```
+
 
     :param _builtins.str route_aggregation_id: The uuid of the route aggregation this data source should retrieve
     """
@@ -233,6 +245,18 @@ def get_route_aggregation_output(route_aggregation_id: pulumi.Input[Optional[_bu
     * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
 
     ## Example Usage
+
+    ```python
+    import pulumi
+    import pulumi_equinix as equinix
+
+    ra_policy = equinix.fabric.get_route_aggregation(uuid="<uuid_of_route_aggregation>")
+    pulumi.export("id", ra_policy.id)
+    pulumi.export("type", ra_policy.type)
+    pulumi.export("state", ra_policy.state)
+    pulumi.export("connectionsCount", ra_policy.connections_count)
+    pulumi.export("rulesCount", ra_policy.rules_count)
+    ```
 
 
     :param _builtins.str route_aggregation_id: The uuid of the route aggregation this data source should retrieve

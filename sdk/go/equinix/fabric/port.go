@@ -329,6 +329,12 @@ func (PortState) ElementType() reflect.Type {
 	return reflect.TypeOf((*portState)(nil)).Elem()
 }
 
+// PortExists checks whether an existing Port resource with the given ID exists.
+func PortExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *PortState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/port:Port", id, state, "", opts...)
+}
+
 type portArgs struct {
 	// Port order account details
 	Account PortAccount `pulumi:"account"`

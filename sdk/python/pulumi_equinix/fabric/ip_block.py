@@ -539,6 +539,42 @@ class IpBlock(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return IpBlock(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            account: pulumi.Input[Optional[Union['IpBlockAccountArgs', 'IpBlockAccountArgsDict', 'outputs.IpBlockAccount']]] = None,
+            assets: pulumi.Input[Optional[Sequence[pulumi.Input[Union['IpBlockAssetArgs', 'IpBlockAssetArgsDict', 'outputs.IpBlockAsset']]]]] = None,
+            change: pulumi.Input[Optional[Union['IpBlockChangeArgs', 'IpBlockChangeArgsDict', 'outputs.IpBlockChange']]] = None,
+            change_log: pulumi.Input[Optional[Union['IpBlockChangeLogArgs', 'IpBlockChangeLogArgsDict', 'outputs.IpBlockChangeLog']]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            location: pulumi.Input[Optional[Union['IpBlockLocationArgs', 'IpBlockLocationArgsDict', 'outputs.IpBlockLocation']]] = None,
+            order: pulumi.Input[Optional[Union['IpBlockOrderArgs', 'IpBlockOrderArgsDict', 'outputs.IpBlockOrder']]] = None,
+            ownership: pulumi.Input[Optional[_builtins.str]] = None,
+            prefix: pulumi.Input[Optional[_builtins.str]] = None,
+            prefix_length: pulumi.Input[Optional[_builtins.int]] = None,
+            project: pulumi.Input[Optional[Union['IpBlockProjectArgs', 'IpBlockProjectArgsDict', 'outputs.IpBlockProject']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['IpBlockTimeoutsArgs', 'IpBlockTimeoutsArgsDict', 'outputs.IpBlockTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["account"] = account
+        __props__["assets"] = assets
+        __props__["change"] = change
+        __props__["changeLog"] = change_log
+        __props__["href"] = href
+        __props__["location"] = location
+        __props__["order"] = order
+        __props__["ownership"] = ownership
+        __props__["prefix"] = prefix
+        __props__["prefixLength"] = prefix_length
+        __props__["project"] = project
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/ipBlock:IpBlock', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def account(self) -> pulumi.Output['outputs.IpBlockAccount']:

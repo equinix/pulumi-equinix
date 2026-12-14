@@ -24,6 +24,7 @@ namespace Pulumi.Equinix.Fabric.Outputs
         /// <summary>
         /// **Deprecated** `Gateway` Use `Router` attribute instead
         /// </summary>
+        [Obsolete(@"use router attribute instead; gateway is no longer a part of the supported backend")]
         public readonly Outputs.GetConnectionZSideAccessPointGatewayResult? Gateway;
         /// <summary>
         /// Virtual device interface
@@ -114,7 +115,9 @@ namespace Pulumi.Equinix.Fabric.Outputs
         {
             Accounts = accounts;
             AuthenticationKey = authenticationKey;
+#pragma warning disable CS0618
             Gateway = gateway;
+#pragma warning restore CS0618
             Interface = @interface;
             LinkProtocol = linkProtocol;
             Location = location;

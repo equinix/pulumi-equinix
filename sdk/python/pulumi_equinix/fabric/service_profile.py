@@ -919,6 +919,54 @@ class ServiceProfile(pulumi.CustomResource):
         __props__.__dict__["visibility"] = visibility
         return ServiceProfile(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            access_point_type_configs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfileAccessPointTypeConfigArgs', 'ServiceProfileAccessPointTypeConfigArgsDict', 'outputs.ServiceProfileAccessPointTypeConfig']]]]] = None,
+            account: pulumi.Input[Optional[Union['ServiceProfileAccountArgs', 'ServiceProfileAccountArgsDict', 'outputs.ServiceProfileAccount']]] = None,
+            allowed_emails: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+            change_log: pulumi.Input[Optional[Union['ServiceProfileChangeLogArgs', 'ServiceProfileChangeLogArgsDict', 'outputs.ServiceProfileChangeLog']]] = None,
+            custom_fields: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfileCustomFieldArgs', 'ServiceProfileCustomFieldArgsDict', 'outputs.ServiceProfileCustomField']]]]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            marketing_info: pulumi.Input[Optional[Union['ServiceProfileMarketingInfoArgs', 'ServiceProfileMarketingInfoArgsDict', 'outputs.ServiceProfileMarketingInfo']]] = None,
+            metros: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfileMetroArgs', 'ServiceProfileMetroArgsDict', 'outputs.ServiceProfileMetro']]]]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfileNotificationArgs', 'ServiceProfileNotificationArgsDict', 'outputs.ServiceProfileNotification']]]]] = None,
+            ports: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfilePortArgs', 'ServiceProfilePortArgsDict', 'outputs.ServiceProfilePort']]]]] = None,
+            project: pulumi.Input[Optional[Union['ServiceProfileProjectArgs', 'ServiceProfileProjectArgsDict', 'outputs.ServiceProfileProject']]] = None,
+            self_profile: pulumi.Input[Optional[_builtins.bool]] = None,
+            state: pulumi.Input[Optional[Union[_builtins.str, 'ProfileState']]] = None,
+            tags: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+            type: pulumi.Input[Optional[Union[_builtins.str, 'ProfileType']]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None,
+            view_point: pulumi.Input[Optional[_builtins.str]] = None,
+            virtual_devices: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceProfileVirtualDeviceArgs', 'ServiceProfileVirtualDeviceArgsDict', 'outputs.ServiceProfileVirtualDevice']]]]] = None,
+            visibility: pulumi.Input[Optional[Union[_builtins.str, 'ProfileVisibility']]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["accessPointTypeConfigs"] = access_point_type_configs
+        __props__["account"] = account
+        __props__["allowedEmails"] = allowed_emails
+        __props__["changeLog"] = change_log
+        __props__["customFields"] = custom_fields
+        __props__["description"] = description
+        __props__["href"] = href
+        __props__["marketingInfo"] = marketing_info
+        __props__["metros"] = metros
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["ports"] = ports
+        __props__["project"] = project
+        __props__["selfProfile"] = self_profile
+        __props__["state"] = state
+        __props__["tags"] = tags
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        __props__["viewPoint"] = view_point
+        __props__["virtualDevices"] = virtual_devices
+        __props__["visibility"] = visibility
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/serviceProfile:ServiceProfile', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="accessPointTypeConfigs")
     def access_point_type_configs(self) -> pulumi.Output[Optional[Sequence['outputs.ServiceProfileAccessPointTypeConfig']]]:

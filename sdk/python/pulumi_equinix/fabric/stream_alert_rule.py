@@ -607,6 +607,38 @@ class StreamAlertRule(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return StreamAlertRule(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            change_log: pulumi.Input[Optional[Union['StreamAlertRuleChangeLogArgs', 'StreamAlertRuleChangeLogArgsDict', 'outputs.StreamAlertRuleChangeLog']]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            detection_method: pulumi.Input[Optional[Union['StreamAlertRuleDetectionMethodArgs', 'StreamAlertRuleDetectionMethodArgsDict', 'outputs.StreamAlertRuleDetectionMethod']]] = None,
+            enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            metric_selector: pulumi.Input[Optional[Union['StreamAlertRuleMetricSelectorArgs', 'StreamAlertRuleMetricSelectorArgsDict', 'outputs.StreamAlertRuleMetricSelector']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            resource_selector: pulumi.Input[Optional[Union['StreamAlertRuleResourceSelectorArgs', 'StreamAlertRuleResourceSelectorArgsDict', 'outputs.StreamAlertRuleResourceSelector']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            stream_id: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['StreamAlertRuleTimeoutsArgs', 'StreamAlertRuleTimeoutsArgsDict', 'outputs.StreamAlertRuleTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["changeLog"] = change_log
+        __props__["description"] = description
+        __props__["detectionMethod"] = detection_method
+        __props__["enabled"] = enabled
+        __props__["href"] = href
+        __props__["metricSelector"] = metric_selector
+        __props__["name"] = name
+        __props__["resourceSelector"] = resource_selector
+        __props__["state"] = state
+        __props__["streamId"] = stream_id
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/streamAlertRule:StreamAlertRule', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="changeLog")
     def change_log(self) -> pulumi.Output['outputs.StreamAlertRuleChangeLog']:

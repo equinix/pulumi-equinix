@@ -222,6 +222,18 @@ def get_stream_alert_rule(alert_rule_id: Optional[_builtins.str] = None,
 
     ## Example Usage
 
+    ```python
+    import pulumi
+    import pulumi_equinix as equinix
+
+    data_stream_alert_rule = equinix.fabric.get_stream_alert_rule(stream_id="<uuid_of_stream>",
+        stream_alert_rule_id="<uuid_of_stream_alert_rule>")
+    pulumi.export("streamAlertRuleType", alert_rule["type"])
+    pulumi.export("streamAlertRuleId", alert_rule["uuid"])
+    pulumi.export("streamAlertRuleState", alert_rule["state"])
+    pulumi.export("streamAlertRuleStreamId", alert_rule["streamId"])
+    ```
+
 
     :param _builtins.str alert_rule_id: The uuid of the stream alert rule
     :param Union['GetStreamAlertRuleDetectionMethodArgs', 'GetStreamAlertRuleDetectionMethodArgsDict', 'outputs.GetStreamAlertRuleDetectionMethodResult'] detection_method: Detection method for stream alert rule
@@ -265,6 +277,18 @@ def get_stream_alert_rule_output(alert_rule_id: pulumi.Input[Optional[_builtins.
     * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
 
     ## Example Usage
+
+    ```python
+    import pulumi
+    import pulumi_equinix as equinix
+
+    data_stream_alert_rule = equinix.fabric.get_stream_alert_rule(stream_id="<uuid_of_stream>",
+        stream_alert_rule_id="<uuid_of_stream_alert_rule>")
+    pulumi.export("streamAlertRuleType", alert_rule["type"])
+    pulumi.export("streamAlertRuleId", alert_rule["uuid"])
+    pulumi.export("streamAlertRuleState", alert_rule["state"])
+    pulumi.export("streamAlertRuleStreamId", alert_rule["streamId"])
+    ```
 
 
     :param _builtins.str alert_rule_id: The uuid of the stream alert rule

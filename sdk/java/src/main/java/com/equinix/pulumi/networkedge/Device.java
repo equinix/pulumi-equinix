@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *         var csr1000v_ha = new Device("csr1000v-ha", DeviceArgs.builder()
  *             .name("tf-csr1000v-p")
  *             .throughput(500)
- *             .throughputUnit("Mbps")
+ *             .throughputUnit(com.pulumi.equinix.networkedge.enums.ThroughputUnit.Mbps)
  *             .metroCode(dc.metroCode())
  *             .typeCode("CSR1000V")
  *             .selfManaged(false)
@@ -224,7 +224,7 @@ import javax.annotation.Nullable;
  *             .content(StdFunctions.file(Map.of("input", filepath)).get("result"))
  *             .metroCode(sv.metroCode())
  *             .deviceTypeCode("AVIATRIX_EDGE_10")
- *             .processType("CLOUD_INIT")
+ *             .processType(com.pulumi.equinix.networkedge.enums.FileType.CloudInit)
  *             .selfManaged(true)
  *             .byol(true)
  *             .build());
@@ -567,7 +567,7 @@ import javax.annotation.Nullable;
  *             .content(StdFunctions.file(Map.of("input", filepath)).get("result"))
  *             .metroCode(sv.metroCode())
  *             .deviceTypeCode("BLUECAT-EDGE-SERVICE-POINT")
- *             .processType("CLOUD_INIT")
+ *             .processType(com.pulumi.equinix.networkedge.enums.FileType.CloudInit)
  *             .selfManaged(true)
  *             .byol(true)
  *             .build());
@@ -577,7 +577,7 @@ import javax.annotation.Nullable;
  *             .content(StdFunctions.file(Map.of("input", filepath)).get("result"))
  *             .metroCode(sv.metroCode())
  *             .deviceTypeCode("BLUECAT-EDGE-SERVICE-POINT")
- *             .processType("CLOUD_INIT")
+ *             .processType(com.pulumi.equinix.networkedge.enums.FileType.CloudInit)
  *             .selfManaged(true)
  *             .byol(true)
  *             .build());
@@ -799,7 +799,7 @@ import javax.annotation.Nullable;
  *             .interfaceCount(10)
  *             .coreCount(2)
  *             .throughput(100)
- *             .throughputUnit("Mbps")
+ *             .throughputUnit(com.pulumi.equinix.networkedge.enums.ThroughputUnit.Mbps)
  *             .sshKey(DeviceSshKeyArgs.builder()
  *                 .username("test")
  *                 .keyName("test-key")
@@ -851,7 +851,7 @@ import javax.annotation.Nullable;
  *             .content(StdFunctions.file(Map.of("input", filepath)).get("result"))
  *             .metroCode(sv.metroCode())
  *             .deviceTypeCode("AVIATRIX_TRANSIT_EDGE")
- *             .processType("CLOUD_INIT")
+ *             .processType(com.pulumi.equinix.networkedge.enums.FileType.CloudInit)
  *             .selfManaged(true)
  *             .byol(true)
  *             .build());

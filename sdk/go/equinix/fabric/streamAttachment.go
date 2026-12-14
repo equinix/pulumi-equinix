@@ -150,6 +150,12 @@ func (StreamAttachmentState) ElementType() reflect.Type {
 	return reflect.TypeOf((*streamAttachmentState)(nil)).Elem()
 }
 
+// StreamAttachmentExists checks whether an existing StreamAttachment resource with the given ID exists.
+func StreamAttachmentExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *StreamAttachmentState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/streamAttachment:StreamAttachment", id, state, "", opts...)
+}
+
 type streamAttachmentArgs struct {
 	// Equinix defined asset category. Matches the product name the asset is a part of
 	Asset string `pulumi:"asset"`

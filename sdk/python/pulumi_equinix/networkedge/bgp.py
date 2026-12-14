@@ -477,6 +477,32 @@ class Bgp(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return Bgp(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            authentication_key: pulumi.Input[Optional[_builtins.str]] = None,
+            connection_id: pulumi.Input[Optional[_builtins.str]] = None,
+            device_id: pulumi.Input[Optional[_builtins.str]] = None,
+            local_asn: pulumi.Input[Optional[_builtins.int]] = None,
+            local_ip_address: pulumi.Input[Optional[_builtins.str]] = None,
+            provisioning_status: pulumi.Input[Optional[_builtins.str]] = None,
+            remote_asn: pulumi.Input[Optional[_builtins.int]] = None,
+            remote_ip_address: pulumi.Input[Optional[_builtins.str]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["authenticationKey"] = authentication_key
+        __props__["connectionId"] = connection_id
+        __props__["deviceId"] = device_id
+        __props__["localAsn"] = local_asn
+        __props__["localIpAddress"] = local_ip_address
+        __props__["provisioningStatus"] = provisioning_status
+        __props__["remoteAsn"] = remote_asn
+        __props__["remoteIpAddress"] = remote_ip_address
+        __props__["state"] = state
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:networkedge/bgp:Bgp', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="authenticationKey")
     def authentication_key(self) -> pulumi.Output[Optional[_builtins.str]]:

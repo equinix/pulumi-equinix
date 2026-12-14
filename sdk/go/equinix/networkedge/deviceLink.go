@@ -170,6 +170,12 @@ func (DeviceLinkState) ElementType() reflect.Type {
 	return reflect.TypeOf((*deviceLinkState)(nil)).Elem()
 }
 
+// DeviceLinkExists checks whether an existing DeviceLink resource with the given ID exists.
+func DeviceLinkExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *DeviceLinkState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:networkedge/deviceLink:DeviceLink", id, state, "", opts...)
+}
+
 type deviceLinkArgs struct {
 	// definition of one or more devices belonging to the device link. See Device section below for more details.
 	Devices []DeviceLinkDevice `pulumi:"devices"`

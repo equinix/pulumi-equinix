@@ -256,6 +256,12 @@ func (ServiceProfileState) ElementType() reflect.Type {
 	return reflect.TypeOf((*serviceProfileState)(nil)).Elem()
 }
 
+// ServiceProfileExists checks whether an existing ServiceProfile resource with the given ID exists.
+func ServiceProfileExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ServiceProfileState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/serviceProfile:ServiceProfile", id, state, "", opts...)
+}
+
 type serviceProfileArgs struct {
 	// Access point config information
 	AccessPointTypeConfigs []ServiceProfileAccessPointTypeConfig `pulumi:"accessPointTypeConfigs"`

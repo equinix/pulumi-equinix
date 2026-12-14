@@ -1310,6 +1310,12 @@ func (ConnectionState) ElementType() reflect.Type {
 	return reflect.TypeOf((*connectionState)(nil)).Elem()
 }
 
+// ConnectionExists checks whether an existing Connection resource with the given ID exists.
+func ConnectionExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ConnectionState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/connection:Connection", id, state, "", opts...)
+}
+
 type connectionArgs struct {
 	// Requester or Customer side connection configuration object of the multi-segment connection
 	ASide ConnectionASide `pulumi:"aSide"`

@@ -19,6 +19,35 @@ import (
 // * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
 //
 // ## Example Usage
+//
+// ```go
+// package main
+//
+// import (
+//
+//	"github.com/equinix/pulumi-equinix/sdk/go/equinix/fabric"
+//	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
+//
+// )
+//
+//	func main() {
+//		pulumi.Run(func(ctx *pulumi.Context) error {
+//			_, err := fabric.LookupStreamAlertRule(ctx, &fabric.LookupStreamAlertRuleArgs{
+//				StreamId:          "<uuid_of_stream>",
+//				StreamAlertRuleId: "<uuid_of_stream_alert_rule>",
+//			}, nil)
+//			if err != nil {
+//				return err
+//			}
+//			ctx.Export("streamAlertRuleType", pulumi.Any(alertRule.Type))
+//			ctx.Export("streamAlertRuleId", pulumi.Any(alertRule.Uuid))
+//			ctx.Export("streamAlertRuleState", pulumi.Any(alertRule.State))
+//			ctx.Export("streamAlertRuleStreamId", pulumi.Any(alertRule.StreamId))
+//			return nil
+//		})
+//	}
+//
+// ```
 func LookupStreamAlertRule(ctx *pulumi.Context, args *LookupStreamAlertRuleArgs, opts ...pulumi.InvokeOption) (*LookupStreamAlertRuleResult, error) {
 	opts = internal.PkgInvokeDefaultOpts(opts)
 	var rv LookupStreamAlertRuleResult

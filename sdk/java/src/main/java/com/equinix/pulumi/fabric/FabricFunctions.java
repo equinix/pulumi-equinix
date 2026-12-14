@@ -3713,6 +3713,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetRouteAggregationArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var raPolicy = FabricFunctions.getRouteAggregation(GetRouteAggregationArgs.builder()
+     *             .uuid("<uuid_of_route_aggregation>")
+     *             .build());
+     * 
+     *         ctx.export("id", raPolicy.id());
+     *         ctx.export("type", raPolicy.type());
+     *         ctx.export("state", raPolicy.state());
+     *         ctx.export("connectionsCount", raPolicy.connectionsCount());
+     *         ctx.export("rulesCount", raPolicy.rulesCount());
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetRouteAggregationResult> getRouteAggregation(GetRouteAggregationArgs args) {
         return getRouteAggregation(args, InvokeOptions.Empty);
@@ -3723,6 +3759,42 @@ public final class FabricFunctions {
      * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetRouteAggregationArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var raPolicy = FabricFunctions.getRouteAggregation(GetRouteAggregationArgs.builder()
+     *             .uuid("<uuid_of_route_aggregation>")
+     *             .build());
+     * 
+     *         ctx.export("id", raPolicy.id());
+     *         ctx.export("type", raPolicy.type());
+     *         ctx.export("state", raPolicy.state());
+     *         ctx.export("connectionsCount", raPolicy.connectionsCount());
+     *         ctx.export("rulesCount", raPolicy.rulesCount());
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetRouteAggregationResult> getRouteAggregationPlain(GetRouteAggregationPlainArgs args) {
@@ -3735,6 +3807,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetRouteAggregationArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var raPolicy = FabricFunctions.getRouteAggregation(GetRouteAggregationArgs.builder()
+     *             .uuid("<uuid_of_route_aggregation>")
+     *             .build());
+     * 
+     *         ctx.export("id", raPolicy.id());
+     *         ctx.export("type", raPolicy.type());
+     *         ctx.export("state", raPolicy.state());
+     *         ctx.export("connectionsCount", raPolicy.connectionsCount());
+     *         ctx.export("rulesCount", raPolicy.rulesCount());
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetRouteAggregationResult> getRouteAggregation(GetRouteAggregationArgs args, InvokeOptions options) {
         return Deployment.getInstance().invoke("equinix:fabric/getRouteAggregation:getRouteAggregation", TypeShape.of(GetRouteAggregationResult.class), args, Utilities.withVersion(options));
@@ -3746,6 +3854,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetRouteAggregationArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var raPolicy = FabricFunctions.getRouteAggregation(GetRouteAggregationArgs.builder()
+     *             .uuid("<uuid_of_route_aggregation>")
+     *             .build());
+     * 
+     *         ctx.export("id", raPolicy.id());
+     *         ctx.export("type", raPolicy.type());
+     *         ctx.export("state", raPolicy.state());
+     *         ctx.export("connectionsCount", raPolicy.connectionsCount());
+     *         ctx.export("rulesCount", raPolicy.rulesCount());
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetRouteAggregationResult> getRouteAggregation(GetRouteAggregationArgs args, InvokeOutputOptions options) {
         return Deployment.getInstance().invoke("equinix:fabric/getRouteAggregation:getRouteAggregation", TypeShape.of(GetRouteAggregationResult.class), args, Utilities.withVersion(options));
@@ -3756,6 +3900,42 @@ public final class FabricFunctions {
      * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetRouteAggregationArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var raPolicy = FabricFunctions.getRouteAggregation(GetRouteAggregationArgs.builder()
+     *             .uuid("<uuid_of_route_aggregation>")
+     *             .build());
+     * 
+     *         ctx.export("id", raPolicy.id());
+     *         ctx.export("type", raPolicy.type());
+     *         ctx.export("state", raPolicy.state());
+     *         ctx.export("connectionsCount", raPolicy.connectionsCount());
+     *         ctx.export("rulesCount", raPolicy.rulesCount());
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetRouteAggregationResult> getRouteAggregationPlain(GetRouteAggregationPlainArgs args, InvokeOptions options) {
@@ -6657,8 +6837,8 @@ public final class FabricFunctions {
      *         ctx.export("supportedBandwidths", service_token.serviceTokenConnections()[0].supportedBandwidths());
      *         ctx.export("virtualDeviceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().type());
      *         ctx.export("virtualDeviceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().uuid());
-     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().type());
-     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().id());
+     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().type());
+     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().id());
      *     }
      * }
      * }
@@ -6709,8 +6889,8 @@ public final class FabricFunctions {
      *         ctx.export("supportedBandwidths", service_token.serviceTokenConnections()[0].supportedBandwidths());
      *         ctx.export("virtualDeviceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().type());
      *         ctx.export("virtualDeviceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().uuid());
-     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().type());
-     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().id());
+     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().type());
+     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().id());
      *     }
      * }
      * }
@@ -6761,8 +6941,8 @@ public final class FabricFunctions {
      *         ctx.export("supportedBandwidths", service_token.serviceTokenConnections()[0].supportedBandwidths());
      *         ctx.export("virtualDeviceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().type());
      *         ctx.export("virtualDeviceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().uuid());
-     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().type());
-     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().id());
+     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().type());
+     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().id());
      *     }
      * }
      * }
@@ -6813,8 +6993,8 @@ public final class FabricFunctions {
      *         ctx.export("supportedBandwidths", service_token.serviceTokenConnections()[0].supportedBandwidths());
      *         ctx.export("virtualDeviceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().type());
      *         ctx.export("virtualDeviceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().uuid());
-     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().type());
-     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().id());
+     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().type());
+     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().id());
      *     }
      * }
      * }
@@ -6865,8 +7045,8 @@ public final class FabricFunctions {
      *         ctx.export("supportedBandwidths", service_token.serviceTokenConnections()[0].supportedBandwidths());
      *         ctx.export("virtualDeviceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().type());
      *         ctx.export("virtualDeviceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].virtualDevice().uuid());
-     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().type());
-     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface().id());
+     *         ctx.export("interfaceType", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().type());
+     *         ctx.export("interfaceUuid", service_token.serviceTokenConnections()[0].zSides()[0].accessPointSelectors()[0].interface_().id());
      *     }
      * }
      * }
@@ -7166,6 +7346,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetStreamAlertRuleArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var dataStreamAlertRule = FabricFunctions.getStreamAlertRule(GetStreamAlertRuleArgs.builder()
+     *             .streamId("<uuid_of_stream>")
+     *             .streamAlertRuleId("<uuid_of_stream_alert_rule>")
+     *             .build());
+     * 
+     *         ctx.export("streamAlertRuleType", alertRule.get("type"));
+     *         ctx.export("streamAlertRuleId", alertRule.get("uuid"));
+     *         ctx.export("streamAlertRuleState", alertRule.get("state"));
+     *         ctx.export("streamAlertRuleStreamId", alertRule.get("streamId"));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetStreamAlertRuleResult> getStreamAlertRule(GetStreamAlertRuleArgs args) {
         return getStreamAlertRule(args, InvokeOptions.Empty);
@@ -7179,6 +7395,42 @@ public final class FabricFunctions {
      * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetStreamAlertRuleArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var dataStreamAlertRule = FabricFunctions.getStreamAlertRule(GetStreamAlertRuleArgs.builder()
+     *             .streamId("<uuid_of_stream>")
+     *             .streamAlertRuleId("<uuid_of_stream_alert_rule>")
+     *             .build());
+     * 
+     *         ctx.export("streamAlertRuleType", alertRule.get("type"));
+     *         ctx.export("streamAlertRuleId", alertRule.get("uuid"));
+     *         ctx.export("streamAlertRuleState", alertRule.get("state"));
+     *         ctx.export("streamAlertRuleStreamId", alertRule.get("streamId"));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetStreamAlertRuleResult> getStreamAlertRulePlain(GetStreamAlertRulePlainArgs args) {
@@ -7194,6 +7446,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetStreamAlertRuleArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var dataStreamAlertRule = FabricFunctions.getStreamAlertRule(GetStreamAlertRuleArgs.builder()
+     *             .streamId("<uuid_of_stream>")
+     *             .streamAlertRuleId("<uuid_of_stream_alert_rule>")
+     *             .build());
+     * 
+     *         ctx.export("streamAlertRuleType", alertRule.get("type"));
+     *         ctx.export("streamAlertRuleId", alertRule.get("uuid"));
+     *         ctx.export("streamAlertRuleState", alertRule.get("state"));
+     *         ctx.export("streamAlertRuleStreamId", alertRule.get("streamId"));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetStreamAlertRuleResult> getStreamAlertRule(GetStreamAlertRuleArgs args, InvokeOptions options) {
         return Deployment.getInstance().invoke("equinix:fabric/getStreamAlertRule:getStreamAlertRule", TypeShape.of(GetStreamAlertRuleResult.class), args, Utilities.withVersion(options));
@@ -7208,6 +7496,42 @@ public final class FabricFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetStreamAlertRuleArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var dataStreamAlertRule = FabricFunctions.getStreamAlertRule(GetStreamAlertRuleArgs.builder()
+     *             .streamId("<uuid_of_stream>")
+     *             .streamAlertRuleId("<uuid_of_stream_alert_rule>")
+     *             .build());
+     * 
+     *         ctx.export("streamAlertRuleType", alertRule.get("type"));
+     *         ctx.export("streamAlertRuleId", alertRule.get("uuid"));
+     *         ctx.export("streamAlertRuleState", alertRule.get("state"));
+     *         ctx.export("streamAlertRuleStreamId", alertRule.get("streamId"));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetStreamAlertRuleResult> getStreamAlertRule(GetStreamAlertRuleArgs args, InvokeOutputOptions options) {
         return Deployment.getInstance().invoke("equinix:fabric/getStreamAlertRule:getStreamAlertRule", TypeShape.of(GetStreamAlertRuleResult.class), args, Utilities.withVersion(options));
@@ -7221,6 +7545,42 @@ public final class FabricFunctions {
      * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.equinix.fabric.FabricFunctions;
+     * import com.pulumi.equinix.fabric.inputs.GetStreamAlertRuleArgs;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var dataStreamAlertRule = FabricFunctions.getStreamAlertRule(GetStreamAlertRuleArgs.builder()
+     *             .streamId("<uuid_of_stream>")
+     *             .streamAlertRuleId("<uuid_of_stream_alert_rule>")
+     *             .build());
+     * 
+     *         ctx.export("streamAlertRuleType", alertRule.get("type"));
+     *         ctx.export("streamAlertRuleId", alertRule.get("uuid"));
+     *         ctx.export("streamAlertRuleState", alertRule.get("state"));
+     *         ctx.export("streamAlertRuleStreamId", alertRule.get("streamId"));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetStreamAlertRuleResult> getStreamAlertRulePlain(GetStreamAlertRulePlainArgs args, InvokeOptions options) {

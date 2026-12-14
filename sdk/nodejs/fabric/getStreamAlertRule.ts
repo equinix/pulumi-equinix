@@ -16,6 +16,20 @@ import * as utilities from "../utilities";
  * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
  *
  * ## Example Usage
+ *
+ * ```typescript
+ * import * as pulumi from "@pulumi/pulumi";
+ * import * as equinix from "@equinix-labs/pulumi-equinix";
+ *
+ * const dataStreamAlertRule = equinix.fabric.getStreamAlertRule({
+ *     streamId: "<uuid_of_stream>",
+ *     streamAlertRuleId: "<uuid_of_stream_alert_rule>",
+ * });
+ * export const streamAlertRuleType = alertRule.type;
+ * export const streamAlertRuleId = alertRule.uuid;
+ * export const streamAlertRuleState = alertRule.state;
+ * export const streamAlertRuleStreamId = alertRule.streamId;
+ * ```
  */
 export function getStreamAlertRule(args: GetStreamAlertRuleArgs, opts?: pulumi.InvokeOptions): Promise<GetStreamAlertRuleResult> {
     opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts || {});
@@ -119,6 +133,20 @@ export interface GetStreamAlertRuleResult {
  * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
  *
  * ## Example Usage
+ *
+ * ```typescript
+ * import * as pulumi from "@pulumi/pulumi";
+ * import * as equinix from "@equinix-labs/pulumi-equinix";
+ *
+ * const dataStreamAlertRule = equinix.fabric.getStreamAlertRule({
+ *     streamId: "<uuid_of_stream>",
+ *     streamAlertRuleId: "<uuid_of_stream_alert_rule>",
+ * });
+ * export const streamAlertRuleType = alertRule.type;
+ * export const streamAlertRuleId = alertRule.uuid;
+ * export const streamAlertRuleState = alertRule.state;
+ * export const streamAlertRuleStreamId = alertRule.streamId;
+ * ```
  */
 export function getStreamAlertRuleOutput(args: GetStreamAlertRuleOutputArgs, opts?: pulumi.InvokeOutputOptions): pulumi.Output<GetStreamAlertRuleResult> {
     opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts || {});

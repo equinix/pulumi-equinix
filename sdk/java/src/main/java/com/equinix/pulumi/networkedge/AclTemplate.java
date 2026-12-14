@@ -55,14 +55,14 @@ import javax.annotation.Nullable;
  *             .inboundRules(            
  *                 AclTemplateInboundRuleArgs.builder()
  *                     .subnet("1.1.1.1/32")
- *                     .protocol("IP")
+ *                     .protocol(com.pulumi.equinix.networkedge.enums.AclRuleProtocolType.IP)
  *                     .srcPort("any")
  *                     .dstPort("any")
  *                     .description("inbound rule description")
  *                     .build(),
  *                 AclTemplateInboundRuleArgs.builder()
  *                     .subnet("172.16.25.0/24")
- *                     .protocol("UDP")
+ *                     .protocol(com.pulumi.equinix.networkedge.enums.AclRuleProtocolType.UDP)
  *                     .srcPort("any")
  *                     .dstPort("53,1045,2041")
  *                     .build())

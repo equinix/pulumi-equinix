@@ -414,6 +414,26 @@ class AclTemplate(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return AclTemplate(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            device_acl_status: pulumi.Input[Optional[_builtins.str]] = None,
+            device_details: pulumi.Input[Optional[Sequence[pulumi.Input[Union['AclTemplateDeviceDetailArgs', 'AclTemplateDeviceDetailArgsDict', 'outputs.AclTemplateDeviceDetail']]]]] = None,
+            inbound_rules: pulumi.Input[Optional[Sequence[pulumi.Input[Union['AclTemplateInboundRuleArgs', 'AclTemplateInboundRuleArgsDict', 'outputs.AclTemplateInboundRule']]]]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            project_id: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["description"] = description
+        __props__["deviceAclStatus"] = device_acl_status
+        __props__["deviceDetails"] = device_details
+        __props__["inboundRules"] = inbound_rules
+        __props__["name"] = name
+        __props__["projectId"] = project_id
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:networkedge/aclTemplate:AclTemplate', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def description(self) -> pulumi.Output[Optional[_builtins.str]]:

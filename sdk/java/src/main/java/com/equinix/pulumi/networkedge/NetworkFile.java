@@ -48,9 +48,9 @@ import javax.annotation.Nullable;
  *         var test_file = new NetworkFile("test-file", NetworkFileArgs.builder()
  *             .fileName("fileName.txt")
  *             .content(StdFunctions.file(Map.of("input", filepath)).get("result"))
- *             .metroCode("SV")
+ *             .metroCode(com.pulumi.equinix.enums.Metro.SiliconValley)
  *             .deviceTypeCode("AVIATRIX_EDGE_10")
- *             .processType("CLOUD_INIT")
+ *             .processType(com.pulumi.equinix.networkedge.enums.FileType.CloudInit)
  *             .selfManaged(true)
  *             .byol(true)
  *             .build());

@@ -207,6 +207,12 @@ func (StreamAlertRuleState) ElementType() reflect.Type {
 	return reflect.TypeOf((*streamAlertRuleState)(nil)).Elem()
 }
 
+// StreamAlertRuleExists checks whether an existing StreamAlertRule resource with the given ID exists.
+func StreamAlertRuleExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *StreamAlertRuleState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/streamAlertRule:StreamAlertRule", id, state, "", opts...)
+}
+
 type streamAlertRuleArgs struct {
 	// Customer-provided stream alert rule description
 	Description string `pulumi:"description"`

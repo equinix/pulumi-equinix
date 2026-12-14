@@ -484,6 +484,36 @@ class RouteFilterRule(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return RouteFilterRule(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            action: pulumi.Input[Optional[_builtins.str]] = None,
+            change_logs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RouteFilterRuleChangeLogArgs', 'RouteFilterRuleChangeLogArgsDict', 'outputs.RouteFilterRuleChangeLog']]]]] = None,
+            changes: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RouteFilterRuleChangeArgs', 'RouteFilterRuleChangeArgsDict', 'outputs.RouteFilterRuleChange']]]]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            prefix: pulumi.Input[Optional[_builtins.str]] = None,
+            prefix_match: pulumi.Input[Optional[_builtins.str]] = None,
+            route_filter_id: pulumi.Input[Optional[_builtins.str]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["action"] = action
+        __props__["changeLogs"] = change_logs
+        __props__["changes"] = changes
+        __props__["description"] = description
+        __props__["href"] = href
+        __props__["name"] = name
+        __props__["prefix"] = prefix
+        __props__["prefixMatch"] = prefix_match
+        __props__["routeFilterId"] = route_filter_id
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/routeFilterRule:RouteFilterRule', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def action(self) -> pulumi.Output[_builtins.str]:

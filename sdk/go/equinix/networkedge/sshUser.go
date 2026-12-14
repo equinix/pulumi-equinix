@@ -139,6 +139,12 @@ func (SshUserState) ElementType() reflect.Type {
 	return reflect.TypeOf((*sshUserState)(nil)).Elem()
 }
 
+// SshUserExists checks whether an existing SshUser resource with the given ID exists.
+func SshUserExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *SshUserState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:networkedge/sshUser:SshUser", id, state, "", opts...)
+}
+
 type sshUserArgs struct {
 	// list of device identifiers to which user will have access.
 	DeviceIds []string `pulumi:"deviceIds"`

@@ -163,6 +163,12 @@ func (AclTemplateState) ElementType() reflect.Type {
 	return reflect.TypeOf((*aclTemplateState)(nil)).Elem()
 }
 
+// AclTemplateExists checks whether an existing AclTemplate resource with the given ID exists.
+func AclTemplateExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *AclTemplateState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:networkedge/aclTemplate:AclTemplate", id, state, "", opts...)
+}
+
 type aclTemplateArgs struct {
 	// Inbound rule description, up to 200 characters.
 	Description *string `pulumi:"description"`

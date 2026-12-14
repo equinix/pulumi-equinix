@@ -456,6 +456,34 @@ class Stream(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return Stream(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            assets_count: pulumi.Input[Optional[_builtins.int]] = None,
+            change_log: pulumi.Input[Optional[Union['StreamChangeLogArgs', 'StreamChangeLogArgsDict', 'outputs.StreamChangeLog']]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            project: pulumi.Input[Optional[Union['StreamProjectArgs', 'StreamProjectArgsDict', 'outputs.StreamProject']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            stream_subscriptions_count: pulumi.Input[Optional[_builtins.int]] = None,
+            timeouts: pulumi.Input[Optional[Union['StreamTimeoutsArgs', 'StreamTimeoutsArgsDict', 'outputs.StreamTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["assetsCount"] = assets_count
+        __props__["changeLog"] = change_log
+        __props__["description"] = description
+        __props__["href"] = href
+        __props__["name"] = name
+        __props__["project"] = project
+        __props__["state"] = state
+        __props__["streamSubscriptionsCount"] = stream_subscriptions_count
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/stream:Stream', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="assetsCount")
     def assets_count(self) -> pulumi.Output[_builtins.int]:

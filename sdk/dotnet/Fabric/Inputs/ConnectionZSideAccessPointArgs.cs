@@ -38,6 +38,7 @@ namespace Pulumi.Equinix.Fabric.Inputs
         /// **Deprecated** `Gateway` Use `Router` attribute instead
         /// </summary>
         [Input("gateway")]
+        [Obsolete(@"use router attribute instead; gateway is no longer a part of the supported backend")]
         public Input<Inputs.ConnectionZSideAccessPointGatewayArgs>? Gateway { get; set; }
 
         /// <summary>

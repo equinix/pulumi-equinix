@@ -154,6 +154,12 @@ func (IpBlockState) ElementType() reflect.Type {
 	return reflect.TypeOf((*ipBlockState)(nil)).Elem()
 }
 
+// IpBlockExists checks whether an existing IpBlock resource with the given ID exists.
+func IpBlockExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *IpBlockState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/ipBlock:IpBlock", id, state, "", opts...)
+}
+
 type ipBlockArgs struct {
 	// Billing account for the IP block
 	Account *IpBlockAccount `pulumi:"account"`

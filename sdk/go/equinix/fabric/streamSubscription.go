@@ -337,6 +337,12 @@ func (StreamSubscriptionState) ElementType() reflect.Type {
 	return reflect.TypeOf((*streamSubscriptionState)(nil)).Elem()
 }
 
+// StreamSubscriptionExists checks whether an existing StreamSubscription resource with the given ID exists.
+func StreamSubscriptionExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *StreamSubscriptionState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/streamSubscription:StreamSubscription", id, state, "", opts...)
+}
+
 type streamSubscriptionArgs struct {
 	// Customer-provided stream subscription description
 	Description string `pulumi:"description"`

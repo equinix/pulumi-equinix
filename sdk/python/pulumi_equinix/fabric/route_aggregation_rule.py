@@ -457,6 +457,34 @@ class RouteAggregationRule(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return RouteAggregationRule(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            change: pulumi.Input[Optional[Union['RouteAggregationRuleChangeArgs', 'RouteAggregationRuleChangeArgsDict', 'outputs.RouteAggregationRuleChange']]] = None,
+            change_log: pulumi.Input[Optional[Union['RouteAggregationRuleChangeLogArgs', 'RouteAggregationRuleChangeLogArgsDict', 'outputs.RouteAggregationRuleChangeLog']]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            prefix: pulumi.Input[Optional[_builtins.str]] = None,
+            route_aggregation_id: pulumi.Input[Optional[_builtins.str]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['RouteAggregationRuleTimeoutsArgs', 'RouteAggregationRuleTimeoutsArgsDict', 'outputs.RouteAggregationRuleTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["change"] = change
+        __props__["changeLog"] = change_log
+        __props__["description"] = description
+        __props__["href"] = href
+        __props__["name"] = name
+        __props__["prefix"] = prefix
+        __props__["routeAggregationId"] = route_aggregation_id
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/routeAggregationRule:RouteAggregationRule', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def change(self) -> pulumi.Output['outputs.RouteAggregationRuleChange']:

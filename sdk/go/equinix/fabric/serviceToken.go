@@ -392,6 +392,12 @@ func (ServiceTokenState) ElementType() reflect.Type {
 	return reflect.TypeOf((*serviceTokenState)(nil)).Elem()
 }
 
+// ServiceTokenExists checks whether an existing ServiceToken resource with the given ID exists.
+func ServiceTokenExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ServiceTokenState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/serviceToken:ServiceToken", id, state, "", opts...)
+}
+
 type serviceTokenArgs struct {
 	// Optional Description to the Service Token you will be creating
 	Description *string `pulumi:"description"`

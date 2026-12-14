@@ -803,6 +803,44 @@ class CloudRouter(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return CloudRouter(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            account: pulumi.Input[Optional[Union['CloudRouterAccountArgs', 'CloudRouterAccountArgsDict', 'outputs.CloudRouterAccount']]] = None,
+            change_logs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['CloudRouterChangeLogArgs', 'CloudRouterChangeLogArgsDict', 'outputs.CloudRouterChangeLog']]]]] = None,
+            connections_count: pulumi.Input[Optional[_builtins.int]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            equinix_asn: pulumi.Input[Optional[_builtins.int]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            location: pulumi.Input[Optional[Union['CloudRouterLocationArgs', 'CloudRouterLocationArgsDict', 'outputs.CloudRouterLocation']]] = None,
+            marketplace_subscription: pulumi.Input[Optional[Union['CloudRouterMarketplaceSubscriptionArgs', 'CloudRouterMarketplaceSubscriptionArgsDict', 'outputs.CloudRouterMarketplaceSubscription']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['CloudRouterNotificationArgs', 'CloudRouterNotificationArgsDict', 'outputs.CloudRouterNotification']]]]] = None,
+            order: pulumi.Input[Optional[Union['CloudRouterOrderArgs', 'CloudRouterOrderArgsDict', 'outputs.CloudRouterOrder']]] = None,
+            package: pulumi.Input[Optional[Union['CloudRouterPackageArgs', 'CloudRouterPackageArgsDict', 'outputs.CloudRouterPackage']]] = None,
+            project: pulumi.Input[Optional[Union['CloudRouterProjectArgs', 'CloudRouterProjectArgsDict', 'outputs.CloudRouterProject']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["account"] = account
+        __props__["changeLogs"] = change_logs
+        __props__["connectionsCount"] = connections_count
+        __props__["description"] = description
+        __props__["equinixAsn"] = equinix_asn
+        __props__["href"] = href
+        __props__["location"] = location
+        __props__["marketplaceSubscription"] = marketplace_subscription
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["order"] = order
+        __props__["package"] = package
+        __props__["project"] = project
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/cloudRouter:CloudRouter', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def account(self) -> pulumi.Output['outputs.CloudRouterAccount']:

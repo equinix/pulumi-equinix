@@ -1016,6 +1016,58 @@ class Port(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return Port(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            account: pulumi.Input[Optional[Union['PortAccountArgs', 'PortAccountArgsDict', 'outputs.PortAccount']]] = None,
+            additional_infos: pulumi.Input[Optional[Sequence[pulumi.Input[Union['PortAdditionalInfoArgs', 'PortAdditionalInfoArgsDict', 'outputs.PortAdditionalInfo']]]]] = None,
+            change_log: pulumi.Input[Optional[Union['PortChangeLogArgs', 'PortChangeLogArgsDict', 'outputs.PortChangeLog']]] = None,
+            connectivity_source_type: pulumi.Input[Optional[_builtins.str]] = None,
+            demarcation_point_ibx: pulumi.Input[Optional[_builtins.str]] = None,
+            device: pulumi.Input[Optional[Union['PortDeviceArgs', 'PortDeviceArgsDict', 'outputs.PortDevice']]] = None,
+            encapsulation: pulumi.Input[Optional[Union['PortEncapsulationArgs', 'PortEncapsulationArgsDict', 'outputs.PortEncapsulation']]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            lag_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+            location: pulumi.Input[Optional[Union['PortLocationArgs', 'PortLocationArgsDict', 'outputs.PortLocation']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['PortNotificationArgs', 'PortNotificationArgsDict', 'outputs.PortNotification']]]]] = None,
+            order: pulumi.Input[Optional[Union['PortOrderArgs', 'PortOrderArgsDict', 'outputs.PortOrder']]] = None,
+            physical_ports: pulumi.Input[Optional[Sequence[pulumi.Input[Union['PortPhysicalPortArgs', 'PortPhysicalPortArgsDict', 'outputs.PortPhysicalPort']]]]] = None,
+            physical_ports_count: pulumi.Input[Optional[_builtins.int]] = None,
+            physical_ports_speed: pulumi.Input[Optional[_builtins.int]] = None,
+            physical_ports_type: pulumi.Input[Optional[_builtins.str]] = None,
+            project: pulumi.Input[Optional[Union['PortProjectArgs', 'PortProjectArgsDict', 'outputs.PortProject']]] = None,
+            redundancy: pulumi.Input[Optional[Union['PortRedundancyArgs', 'PortRedundancyArgsDict', 'outputs.PortRedundancy']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['PortTimeoutsArgs', 'PortTimeoutsArgsDict', 'outputs.PortTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["account"] = account
+        __props__["additionalInfos"] = additional_infos
+        __props__["changeLog"] = change_log
+        __props__["connectivitySourceType"] = connectivity_source_type
+        __props__["demarcationPointIbx"] = demarcation_point_ibx
+        __props__["device"] = device
+        __props__["encapsulation"] = encapsulation
+        __props__["href"] = href
+        __props__["lagEnabled"] = lag_enabled
+        __props__["location"] = location
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["order"] = order
+        __props__["physicalPorts"] = physical_ports
+        __props__["physicalPortsCount"] = physical_ports_count
+        __props__["physicalPortsSpeed"] = physical_ports_speed
+        __props__["physicalPortsType"] = physical_ports_type
+        __props__["project"] = project
+        __props__["redundancy"] = redundancy
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/port:Port', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def account(self) -> pulumi.Output['outputs.PortAccount']:

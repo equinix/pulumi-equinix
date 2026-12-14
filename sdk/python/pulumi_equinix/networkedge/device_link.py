@@ -473,6 +473,28 @@ class DeviceLink(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return DeviceLink(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            devices: pulumi.Input[Optional[Sequence[pulumi.Input[Union['DeviceLinkDeviceArgs', 'DeviceLinkDeviceArgsDict', 'outputs.DeviceLinkDevice']]]]] = None,
+            metro_links: pulumi.Input[Optional[Sequence[pulumi.Input[Union['DeviceLinkMetroLinkArgs', 'DeviceLinkMetroLinkArgsDict', 'outputs.DeviceLinkMetroLink']]]]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            project_id: pulumi.Input[Optional[_builtins.str]] = None,
+            redundancy_type: pulumi.Input[Optional[_builtins.str]] = None,
+            status: pulumi.Input[Optional[_builtins.str]] = None,
+            subnet: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["devices"] = devices
+        __props__["metroLinks"] = metro_links
+        __props__["name"] = name
+        __props__["projectId"] = project_id
+        __props__["redundancyType"] = redundancy_type
+        __props__["status"] = status
+        __props__["subnet"] = subnet
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:networkedge/deviceLink:DeviceLink', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def devices(self) -> pulumi.Output[Sequence['outputs.DeviceLinkDevice']]:

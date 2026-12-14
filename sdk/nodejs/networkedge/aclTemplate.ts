@@ -63,6 +63,17 @@ export class AclTemplate extends pulumi.CustomResource {
         return new AclTemplate(name, <any>state, { ...opts, id: id });
     }
 
+    /**
+     * Check whether an existing AclTemplate resource with the given ID exists.
+     *
+     * @param id The _unique_ provider ID of the resource to check.
+     * @param state Any extra arguments used during the lookup.
+     * @param opts Optional settings to control the behavior of the CustomResource.
+     */
+    public static exists(id: pulumi.Input<string>, state?: AclTemplateState, opts?: pulumi.CustomResourceOptions): pulumi.Output<boolean> {
+        return pulumi.runtime.existsResource("equinix:networkedge/aclTemplate:AclTemplate", id, <any>state || {}, { ...opts }, undefined);
+    }
+
     /** @internal */
     public static readonly __pulumiType = 'equinix:networkedge/aclTemplate:AclTemplate';
 

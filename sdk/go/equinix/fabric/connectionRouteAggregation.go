@@ -132,6 +132,12 @@ func (ConnectionRouteAggregationState) ElementType() reflect.Type {
 	return reflect.TypeOf((*connectionRouteAggregationState)(nil)).Elem()
 }
 
+// ConnectionRouteAggregationExists checks whether an existing ConnectionRouteAggregation resource with the given ID exists.
+func ConnectionRouteAggregationExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ConnectionRouteAggregationState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/connectionRouteAggregation:ConnectionRouteAggregation", id, state, "", opts...)
+}
+
 type connectionRouteAggregationArgs struct {
 	// Equinix Assigned UUID of the Equinix Connection to attach the Route Aggregation Policy to
 	ConnectionId string `pulumi:"connectionId"`

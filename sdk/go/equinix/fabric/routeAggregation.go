@@ -167,6 +167,12 @@ func (RouteAggregationState) ElementType() reflect.Type {
 	return reflect.TypeOf((*routeAggregationState)(nil)).Elem()
 }
 
+// RouteAggregationExists checks whether an existing RouteAggregation resource with the given ID exists.
+func RouteAggregationExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *RouteAggregationState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/routeAggregation:RouteAggregation", id, state, "", opts...)
+}
+
 type routeAggregationArgs struct {
 	// Customer-provided route aggregation description
 	Description *string `pulumi:"description"`

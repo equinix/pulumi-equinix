@@ -150,6 +150,12 @@ func (AsnState) ElementType() reflect.Type {
 	return reflect.TypeOf((*asnState)(nil)).Elem()
 }
 
+// AsnExists checks whether an existing Asn resource with the given ID exists.
+func AsnExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *AsnState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/asn:Asn", id, state, "", opts...)
+}
+
 type asnArgs struct {
 	// Location of a PRIVATE_ASN
 	Location *AsnLocation `pulumi:"location"`

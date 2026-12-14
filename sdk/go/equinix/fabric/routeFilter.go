@@ -137,6 +137,12 @@ func (RouteFilterState) ElementType() reflect.Type {
 	return reflect.TypeOf((*routeFilterState)(nil)).Elem()
 }
 
+// RouteFilterExists checks whether an existing RouteFilter resource with the given ID exists.
+func RouteFilterExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *RouteFilterState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/routeFilter:RouteFilter", id, state, "", opts...)
+}
+
 type routeFilterArgs struct {
 	// Optional description to add to the Route Filter you will be creating
 	Description *string `pulumi:"description"`

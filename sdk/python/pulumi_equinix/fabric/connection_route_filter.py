@@ -348,6 +348,26 @@ class ConnectionRouteFilter(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return ConnectionRouteFilter(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            attachment_status: pulumi.Input[Optional[_builtins.str]] = None,
+            connection_id: pulumi.Input[Optional[_builtins.str]] = None,
+            direction: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            route_filter_id: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["attachmentStatus"] = attachment_status
+        __props__["connectionId"] = connection_id
+        __props__["direction"] = direction
+        __props__["href"] = href
+        __props__["routeFilterId"] = route_filter_id
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/connectionRouteFilter:ConnectionRouteFilter', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="attachmentStatus")
     def attachment_status(self) -> pulumi.Output[_builtins.str]:

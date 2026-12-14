@@ -643,6 +643,46 @@ class InternetAccessService(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return InternetAccessService(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            account: pulumi.Input[Optional[Union['InternetAccessServiceAccountArgs', 'InternetAccessServiceAccountArgsDict', 'outputs.InternetAccessServiceAccount']]] = None,
+            bandwidth: pulumi.Input[Optional[_builtins.int]] = None,
+            bandwidth_commit: pulumi.Input[Optional[_builtins.int]] = None,
+            billing: pulumi.Input[Optional[Union['InternetAccessServiceBillingArgs', 'InternetAccessServiceBillingArgsDict', 'outputs.InternetAccessServiceBilling']]] = None,
+            change: pulumi.Input[Optional[Union['InternetAccessServiceChangeArgs', 'InternetAccessServiceChangeArgsDict', 'outputs.InternetAccessServiceChange']]] = None,
+            change_log: pulumi.Input[Optional[Union['InternetAccessServiceChangeLogArgs', 'InternetAccessServiceChangeLogArgsDict', 'outputs.InternetAccessServiceChangeLog']]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            locations: pulumi.Input[Optional[Sequence[pulumi.Input[Union['InternetAccessServiceLocationArgs', 'InternetAccessServiceLocationArgsDict', 'outputs.InternetAccessServiceLocation']]]]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            order: pulumi.Input[Optional[Union['InternetAccessServiceOrderArgs', 'InternetAccessServiceOrderArgsDict', 'outputs.InternetAccessServiceOrder']]] = None,
+            project: pulumi.Input[Optional[Union['InternetAccessServiceProjectArgs', 'InternetAccessServiceProjectArgsDict', 'outputs.InternetAccessServiceProject']]] = None,
+            routing_protocol: pulumi.Input[Optional[Union['InternetAccessServiceRoutingProtocolArgs', 'InternetAccessServiceRoutingProtocolArgsDict', 'outputs.InternetAccessServiceRoutingProtocol']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['InternetAccessServiceTimeoutsArgs', 'InternetAccessServiceTimeoutsArgsDict', 'outputs.InternetAccessServiceTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            use_case: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["account"] = account
+        __props__["bandwidth"] = bandwidth
+        __props__["bandwidthCommit"] = bandwidth_commit
+        __props__["billing"] = billing
+        __props__["change"] = change
+        __props__["changeLog"] = change_log
+        __props__["href"] = href
+        __props__["locations"] = locations
+        __props__["name"] = name
+        __props__["order"] = order
+        __props__["project"] = project
+        __props__["routingProtocol"] = routing_protocol
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["useCase"] = use_case
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/internetAccessService:InternetAccessService', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def account(self) -> pulumi.Output['outputs.InternetAccessServiceAccount']:

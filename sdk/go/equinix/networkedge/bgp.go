@@ -181,6 +181,12 @@ func (BgpState) ElementType() reflect.Type {
 	return reflect.TypeOf((*bgpState)(nil)).Elem()
 }
 
+// BgpExists checks whether an existing Bgp resource with the given ID exists.
+func BgpExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *BgpState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:networkedge/bgp:Bgp", id, state, "", opts...)
+}
+
 type bgpArgs struct {
 	// shared key used for BGP peer authentication.
 	AuthenticationKey *string `pulumi:"authenticationKey"`

@@ -2367,6 +2367,52 @@ class Connection(pulumi.CustomResource):
         __props__.__dict__["z_side"] = z_side
         return Connection(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            a_side: pulumi.Input[Optional[Union['ConnectionASideArgs', 'ConnectionASideArgsDict', 'outputs.ConnectionASide']]] = None,
+            account: pulumi.Input[Optional[Union['ConnectionAccountArgs', 'ConnectionAccountArgsDict', 'outputs.ConnectionAccount']]] = None,
+            additional_info: pulumi.Input[Optional[Sequence[pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]]]]] = None,
+            bandwidth: pulumi.Input[Optional[_builtins.int]] = None,
+            change_log: pulumi.Input[Optional[Union['ConnectionChangeLogArgs', 'ConnectionChangeLogArgsDict', 'outputs.ConnectionChangeLog']]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            direction: pulumi.Input[Optional[_builtins.str]] = None,
+            geo_scope: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            is_remote: pulumi.Input[Optional[_builtins.bool]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ConnectionNotificationArgs', 'ConnectionNotificationArgsDict', 'outputs.ConnectionNotification']]]]] = None,
+            operation: pulumi.Input[Optional[Union['ConnectionOperationArgs', 'ConnectionOperationArgsDict', 'outputs.ConnectionOperation']]] = None,
+            order: pulumi.Input[Optional[Union['ConnectionOrderArgs', 'ConnectionOrderArgsDict', 'outputs.ConnectionOrder']]] = None,
+            project: pulumi.Input[Optional[Union['ConnectionProjectArgs', 'ConnectionProjectArgsDict', 'outputs.ConnectionProject']]] = None,
+            redundancy: pulumi.Input[Optional[Union['ConnectionRedundancyArgs', 'ConnectionRedundancyArgsDict', 'outputs.ConnectionRedundancy']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[Union[_builtins.str, 'ConnectionType']]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None,
+            z_side: pulumi.Input[Optional[Union['ConnectionZSideArgs', 'ConnectionZSideArgsDict', 'outputs.ConnectionZSide']]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["aSide"] = a_side
+        __props__["account"] = account
+        __props__["additionalInfo"] = additional_info
+        __props__["bandwidth"] = bandwidth
+        __props__["changeLog"] = change_log
+        __props__["description"] = description
+        __props__["direction"] = direction
+        __props__["geoScope"] = geo_scope
+        __props__["href"] = href
+        __props__["isRemote"] = is_remote
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["operation"] = operation
+        __props__["order"] = order
+        __props__["project"] = project
+        __props__["redundancy"] = redundancy
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        __props__["zSide"] = z_side
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/connection:Connection', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="aSide")
     def a_side(self) -> pulumi.Output['outputs.ConnectionASide']:

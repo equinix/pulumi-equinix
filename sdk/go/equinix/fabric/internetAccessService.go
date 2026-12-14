@@ -177,6 +177,12 @@ func (InternetAccessServiceState) ElementType() reflect.Type {
 	return reflect.TypeOf((*internetAccessServiceState)(nil)).Elem()
 }
 
+// InternetAccessServiceExists checks whether an existing InternetAccessService resource with the given ID exists.
+func InternetAccessServiceExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *InternetAccessServiceState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/internetAccessService:InternetAccessService", id, state, "", opts...)
+}
+
 type internetAccessServiceArgs struct {
 	// Account the service is billed to
 	Account InternetAccessServiceAccount `pulumi:"account"`

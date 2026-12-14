@@ -892,6 +892,50 @@ class RoutingProtocol(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return RoutingProtocol(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            as_override_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+            bfd: pulumi.Input[Optional[Union['RoutingProtocolBfdArgs', 'RoutingProtocolBfdArgsDict', 'outputs.RoutingProtocolBfd']]] = None,
+            bgp_auth_key: pulumi.Input[Optional[_builtins.str]] = None,
+            bgp_ipv4: pulumi.Input[Optional[Union['RoutingProtocolBgpIpv4Args', 'RoutingProtocolBgpIpv4ArgsDict', 'outputs.RoutingProtocolBgpIpv4']]] = None,
+            bgp_ipv6: pulumi.Input[Optional[Union['RoutingProtocolBgpIpv6Args', 'RoutingProtocolBgpIpv6ArgsDict', 'outputs.RoutingProtocolBgpIpv6']]] = None,
+            change_logs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RoutingProtocolChangeLogArgs', 'RoutingProtocolChangeLogArgsDict', 'outputs.RoutingProtocolChangeLog']]]]] = None,
+            changes: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RoutingProtocolChangeArgs', 'RoutingProtocolChangeArgsDict', 'outputs.RoutingProtocolChange']]]]] = None,
+            connection_uuid: pulumi.Input[Optional[_builtins.str]] = None,
+            customer_asn: pulumi.Input[Optional[_builtins.int]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            direct_ipv4: pulumi.Input[Optional[Union['RoutingProtocolDirectIpv4Args', 'RoutingProtocolDirectIpv4ArgsDict', 'outputs.RoutingProtocolDirectIpv4']]] = None,
+            direct_ipv6: pulumi.Input[Optional[Union['RoutingProtocolDirectIpv6Args', 'RoutingProtocolDirectIpv6ArgsDict', 'outputs.RoutingProtocolDirectIpv6']]] = None,
+            equinix_asn: pulumi.Input[Optional[_builtins.int]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            operations: pulumi.Input[Optional[Sequence[pulumi.Input[Union['RoutingProtocolOperationArgs', 'RoutingProtocolOperationArgsDict', 'outputs.RoutingProtocolOperation']]]]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["asOverrideEnabled"] = as_override_enabled
+        __props__["bfd"] = bfd
+        __props__["bgpAuthKey"] = bgp_auth_key
+        __props__["bgpIpv4"] = bgp_ipv4
+        __props__["bgpIpv6"] = bgp_ipv6
+        __props__["changeLogs"] = change_logs
+        __props__["changes"] = changes
+        __props__["connectionUuid"] = connection_uuid
+        __props__["customerAsn"] = customer_asn
+        __props__["description"] = description
+        __props__["directIpv4"] = direct_ipv4
+        __props__["directIpv6"] = direct_ipv6
+        __props__["equinixAsn"] = equinix_asn
+        __props__["href"] = href
+        __props__["name"] = name
+        __props__["operations"] = operations
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/routingProtocol:RoutingProtocol', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="asOverrideEnabled")
     def as_override_enabled(self) -> pulumi.Output[_builtins.bool]:

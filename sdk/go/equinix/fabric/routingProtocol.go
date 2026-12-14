@@ -312,6 +312,12 @@ func (RoutingProtocolState) ElementType() reflect.Type {
 	return reflect.TypeOf((*routingProtocolState)(nil)).Elem()
 }
 
+// RoutingProtocolExists checks whether an existing RoutingProtocol resource with the given ID exists.
+func RoutingProtocolExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *RoutingProtocolState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/routingProtocol:RoutingProtocol", id, state, "", opts...)
+}
+
 type routingProtocolArgs struct {
 	// Enable AS number override
 	AsOverrideEnabled *bool `pulumi:"asOverrideEnabled"`

@@ -196,6 +196,12 @@ func (NetworkFileState) ElementType() reflect.Type {
 	return reflect.TypeOf((*networkFileState)(nil)).Elem()
 }
 
+// NetworkFileExists checks whether an existing NetworkFile resource with the given ID exists.
+func NetworkFileExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *NetworkFileState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:networkedge/networkFile:NetworkFile", id, state, "", opts...)
+}
+
 type networkFileArgs struct {
 	// Boolean value that determines device licensing mode, i.e., `bring your own license` or `subscription`.
 	Byol bool `pulumi:"byol"`

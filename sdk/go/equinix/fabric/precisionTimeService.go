@@ -219,6 +219,12 @@ func (PrecisionTimeServiceState) ElementType() reflect.Type {
 	return reflect.TypeOf((*precisionTimeServiceState)(nil)).Elem()
 }
 
+// PrecisionTimeServiceExists checks whether an existing PrecisionTimeService resource with the given ID exists.
+func PrecisionTimeServiceExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *PrecisionTimeServiceState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/precisionTimeService:PrecisionTimeService", id, state, "", opts...)
+}
+
 type precisionTimeServiceArgs struct {
 	// An array of objects with unique identifiers of connections.
 	Connections []PrecisionTimeServiceConnection `pulumi:"connections"`

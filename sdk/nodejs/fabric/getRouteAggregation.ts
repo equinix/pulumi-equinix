@@ -13,6 +13,20 @@ import * as utilities from "../utilities";
  * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
  *
  * ## Example Usage
+ *
+ * ```typescript
+ * import * as pulumi from "@pulumi/pulumi";
+ * import * as equinix from "@equinix-labs/pulumi-equinix";
+ *
+ * const raPolicy = equinix.fabric.getRouteAggregation({
+ *     uuid: "<uuid_of_route_aggregation>",
+ * });
+ * export const id = raPolicy.then(raPolicy => raPolicy.id);
+ * export const type = raPolicy.then(raPolicy => raPolicy.type);
+ * export const state = raPolicy.then(raPolicy => raPolicy.state);
+ * export const connectionsCount = raPolicy.then(raPolicy => raPolicy.connectionsCount);
+ * export const rulesCount = raPolicy.then(raPolicy => raPolicy.rulesCount);
+ * ```
  */
 export function getRouteAggregation(args: GetRouteAggregationArgs, opts?: pulumi.InvokeOptions): Promise<GetRouteAggregationResult> {
     opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts || {});
@@ -94,6 +108,20 @@ export interface GetRouteAggregationResult {
  * * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
  *
  * ## Example Usage
+ *
+ * ```typescript
+ * import * as pulumi from "@pulumi/pulumi";
+ * import * as equinix from "@equinix-labs/pulumi-equinix";
+ *
+ * const raPolicy = equinix.fabric.getRouteAggregation({
+ *     uuid: "<uuid_of_route_aggregation>",
+ * });
+ * export const id = raPolicy.then(raPolicy => raPolicy.id);
+ * export const type = raPolicy.then(raPolicy => raPolicy.type);
+ * export const state = raPolicy.then(raPolicy => raPolicy.state);
+ * export const connectionsCount = raPolicy.then(raPolicy => raPolicy.connectionsCount);
+ * export const rulesCount = raPolicy.then(raPolicy => raPolicy.rulesCount);
+ * ```
  */
 export function getRouteAggregationOutput(args: GetRouteAggregationOutputArgs, opts?: pulumi.InvokeOutputOptions): pulumi.Output<GetRouteAggregationResult> {
     opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts || {});

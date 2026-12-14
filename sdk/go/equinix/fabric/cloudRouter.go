@@ -276,6 +276,12 @@ func (CloudRouterState) ElementType() reflect.Type {
 	return reflect.TypeOf((*cloudRouterState)(nil)).Elem()
 }
 
+// CloudRouterExists checks whether an existing CloudRouter resource with the given ID exists.
+func CloudRouterExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *CloudRouterState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/cloudRouter:CloudRouter", id, state, "", opts...)
+}
+
 type cloudRouterArgs struct {
 	// Customer account information that is associated with this Fabric Cloud Router
 	Account *CloudRouterAccount `pulumi:"account"`

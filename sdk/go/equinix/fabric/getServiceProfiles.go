@@ -33,7 +33,7 @@ import (
 //		pulumi.Run(func(ctx *pulumi.Context) error {
 //			test, err := fabric.GetServiceProfiles(ctx, &fabric.GetServiceProfilesArgs{
 //				AndFilters: pulumi.BoolRef(true),
-//				Filter: fabric.GetServiceProfilesFilter{
+//				Filter: *fabric.GetServiceProfilesFilter{
 //					Property: "/type",
 //					Operator: "=",
 //					Values: []string{

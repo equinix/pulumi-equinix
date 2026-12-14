@@ -658,6 +658,46 @@ class PrecisionTimeService(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return PrecisionTimeService(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            account: pulumi.Input[Optional[Union['PrecisionTimeServiceAccountArgs', 'PrecisionTimeServiceAccountArgsDict', 'outputs.PrecisionTimeServiceAccount']]] = None,
+            change_log: pulumi.Input[Optional[Union['PrecisionTimeServiceChangeLogArgs', 'PrecisionTimeServiceChangeLogArgsDict', 'outputs.PrecisionTimeServiceChangeLog']]] = None,
+            connections: pulumi.Input[Optional[Sequence[pulumi.Input[Union['PrecisionTimeServiceConnectionArgs', 'PrecisionTimeServiceConnectionArgsDict', 'outputs.PrecisionTimeServiceConnection']]]]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            ipv4: pulumi.Input[Optional[Union['PrecisionTimeServiceIpv4Args', 'PrecisionTimeServiceIpv4ArgsDict', 'outputs.PrecisionTimeServiceIpv4']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            ntp_advanced_configurations: pulumi.Input[Optional[Sequence[pulumi.Input[Union['PrecisionTimeServiceNtpAdvancedConfigurationArgs', 'PrecisionTimeServiceNtpAdvancedConfigurationArgsDict', 'outputs.PrecisionTimeServiceNtpAdvancedConfiguration']]]]] = None,
+            operation: pulumi.Input[Optional[Union['PrecisionTimeServiceOperationArgs', 'PrecisionTimeServiceOperationArgsDict', 'outputs.PrecisionTimeServiceOperation']]] = None,
+            order: pulumi.Input[Optional[Union['PrecisionTimeServiceOrderArgs', 'PrecisionTimeServiceOrderArgsDict', 'outputs.PrecisionTimeServiceOrder']]] = None,
+            package: pulumi.Input[Optional[Union['PrecisionTimeServicePackageArgs', 'PrecisionTimeServicePackageArgsDict', 'outputs.PrecisionTimeServicePackage']]] = None,
+            precision_time_price: pulumi.Input[Optional[Union['PrecisionTimeServicePrecisionTimePriceArgs', 'PrecisionTimeServicePrecisionTimePriceArgsDict', 'outputs.PrecisionTimeServicePrecisionTimePrice']]] = None,
+            project: pulumi.Input[Optional[Union['PrecisionTimeServiceProjectArgs', 'PrecisionTimeServiceProjectArgsDict', 'outputs.PrecisionTimeServiceProject']]] = None,
+            ptp_advanced_configuration: pulumi.Input[Optional[Union['PrecisionTimeServicePtpAdvancedConfigurationArgs', 'PrecisionTimeServicePtpAdvancedConfigurationArgsDict', 'outputs.PrecisionTimeServicePtpAdvancedConfiguration']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['PrecisionTimeServiceTimeoutsArgs', 'PrecisionTimeServiceTimeoutsArgsDict', 'outputs.PrecisionTimeServiceTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["account"] = account
+        __props__["changeLog"] = change_log
+        __props__["connections"] = connections
+        __props__["href"] = href
+        __props__["ipv4"] = ipv4
+        __props__["name"] = name
+        __props__["ntpAdvancedConfigurations"] = ntp_advanced_configurations
+        __props__["operation"] = operation
+        __props__["order"] = order
+        __props__["package"] = package
+        __props__["precisionTimePrice"] = precision_time_price
+        __props__["project"] = project
+        __props__["ptpAdvancedConfiguration"] = ptp_advanced_configuration
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/precisionTimeService:PrecisionTimeService', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def account(self) -> pulumi.Output['outputs.PrecisionTimeServiceAccount']:

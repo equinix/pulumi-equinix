@@ -16,6 +16,35 @@ import (
 // * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
 //
 // ## Example Usage
+//
+// ```go
+// package main
+//
+// import (
+//
+//	"github.com/equinix/pulumi-equinix/sdk/go/equinix/fabric"
+//	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
+//
+// )
+//
+//	func main() {
+//		pulumi.Run(func(ctx *pulumi.Context) error {
+//			raPolicy, err := fabric.LookupRouteAggregation(ctx, &fabric.LookupRouteAggregationArgs{
+//				Uuid: "<uuid_of_route_aggregation>",
+//			}, nil)
+//			if err != nil {
+//				return err
+//			}
+//			ctx.Export("id", raPolicy.Id)
+//			ctx.Export("type", raPolicy.Type)
+//			ctx.Export("state", raPolicy.State)
+//			ctx.Export("connectionsCount", raPolicy.ConnectionsCount)
+//			ctx.Export("rulesCount", raPolicy.RulesCount)
+//			return nil
+//		})
+//	}
+//
+// ```
 func LookupRouteAggregation(ctx *pulumi.Context, args *LookupRouteAggregationArgs, opts ...pulumi.InvokeOption) (*LookupRouteAggregationResult, error) {
 	opts = internal.PkgInvokeDefaultOpts(opts)
 	var rv LookupRouteAggregationResult

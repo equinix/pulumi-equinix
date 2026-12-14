@@ -323,6 +323,26 @@ class ConnectionRouteAggregation(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return ConnectionRouteAggregation(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            attachment_status: pulumi.Input[Optional[_builtins.str]] = None,
+            connection_id: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            route_aggregation_id: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['ConnectionRouteAggregationTimeoutsArgs', 'ConnectionRouteAggregationTimeoutsArgsDict', 'outputs.ConnectionRouteAggregationTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["attachmentStatus"] = attachment_status
+        __props__["connectionId"] = connection_id
+        __props__["href"] = href
+        __props__["routeAggregationId"] = route_aggregation_id
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/connectionRouteAggregation:ConnectionRouteAggregation', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="attachmentStatus")
     def attachment_status(self) -> pulumi.Output[_builtins.str]:

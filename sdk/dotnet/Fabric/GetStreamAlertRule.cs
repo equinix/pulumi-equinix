@@ -20,6 +20,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var dataStreamAlertRule = Equinix.Fabric.GetStreamAlertRule.Invoke(new()
+        ///     {
+        ///         StreamId = "&lt;uuid_of_stream&gt;",
+        ///         StreamAlertRuleId = "&lt;uuid_of_stream_alert_rule&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["streamAlertRuleType"] = alertRule.Type,
+        ///         ["streamAlertRuleId"] = alertRule.Uuid,
+        ///         ["streamAlertRuleState"] = alertRule.State,
+        ///         ["streamAlertRuleStreamId"] = alertRule.StreamId,
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Task<GetStreamAlertRuleResult> InvokeAsync(GetStreamAlertRuleArgs args, InvokeOptions? options = null)
             => global::Pulumi.Deployment.Instance.InvokeAsync<GetStreamAlertRuleResult>("equinix:fabric/getStreamAlertRule:getStreamAlertRule", args ?? new GetStreamAlertRuleArgs(), options.WithDefaults());
@@ -33,6 +57,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var dataStreamAlertRule = Equinix.Fabric.GetStreamAlertRule.Invoke(new()
+        ///     {
+        ///         StreamId = "&lt;uuid_of_stream&gt;",
+        ///         StreamAlertRuleId = "&lt;uuid_of_stream_alert_rule&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["streamAlertRuleType"] = alertRule.Type,
+        ///         ["streamAlertRuleId"] = alertRule.Uuid,
+        ///         ["streamAlertRuleState"] = alertRule.State,
+        ///         ["streamAlertRuleStreamId"] = alertRule.StreamId,
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Output<GetStreamAlertRuleResult> Invoke(GetStreamAlertRuleInvokeArgs args, InvokeOptions? options = null)
             => global::Pulumi.Deployment.Instance.Invoke<GetStreamAlertRuleResult>("equinix:fabric/getStreamAlertRule:getStreamAlertRule", args ?? new GetStreamAlertRuleInvokeArgs(), options.WithDefaults());
@@ -46,6 +94,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Stream-Alert-Rules
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var dataStreamAlertRule = Equinix.Fabric.GetStreamAlertRule.Invoke(new()
+        ///     {
+        ///         StreamId = "&lt;uuid_of_stream&gt;",
+        ///         StreamAlertRuleId = "&lt;uuid_of_stream_alert_rule&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["streamAlertRuleType"] = alertRule.Type,
+        ///         ["streamAlertRuleId"] = alertRule.Uuid,
+        ///         ["streamAlertRuleState"] = alertRule.State,
+        ///         ["streamAlertRuleStreamId"] = alertRule.StreamId,
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Output<GetStreamAlertRuleResult> Invoke(GetStreamAlertRuleInvokeArgs args, InvokeOutputOptions options)
             => global::Pulumi.Deployment.Instance.Invoke<GetStreamAlertRuleResult>("equinix:fabric/getStreamAlertRule:getStreamAlertRule", args ?? new GetStreamAlertRuleInvokeArgs(), options.WithDefaults());

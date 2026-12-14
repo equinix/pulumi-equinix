@@ -17,6 +17,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var raPolicy = Equinix.Fabric.GetRouteAggregation.Invoke(new()
+        ///     {
+        ///         Uuid = "&lt;uuid_of_route_aggregation&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["id"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Id),
+        ///         ["type"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Type),
+        ///         ["state"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.State),
+        ///         ["connectionsCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.ConnectionsCount),
+        ///         ["rulesCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.RulesCount),
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Task<GetRouteAggregationResult> InvokeAsync(GetRouteAggregationArgs args, InvokeOptions? options = null)
             => global::Pulumi.Deployment.Instance.InvokeAsync<GetRouteAggregationResult>("equinix:fabric/getRouteAggregation:getRouteAggregation", args ?? new GetRouteAggregationArgs(), options.WithDefaults());
@@ -27,6 +51,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var raPolicy = Equinix.Fabric.GetRouteAggregation.Invoke(new()
+        ///     {
+        ///         Uuid = "&lt;uuid_of_route_aggregation&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["id"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Id),
+        ///         ["type"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Type),
+        ///         ["state"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.State),
+        ///         ["connectionsCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.ConnectionsCount),
+        ///         ["rulesCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.RulesCount),
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Output<GetRouteAggregationResult> Invoke(GetRouteAggregationInvokeArgs args, InvokeOptions? options = null)
             => global::Pulumi.Deployment.Instance.Invoke<GetRouteAggregationResult>("equinix:fabric/getRouteAggregation:getRouteAggregation", args ?? new GetRouteAggregationInvokeArgs(), options.WithDefaults());
@@ -37,6 +85,30 @@ namespace Pulumi.Equinix.Fabric
         /// * API: https://docs.equinix.com/api-catalog/fabricv4/#tag/Route-Aggregations
         /// 
         /// ## Example Usage
+        /// 
+        /// ```csharp
+        /// using System.Collections.Generic;
+        /// using System.Linq;
+        /// using Pulumi;
+        /// using Equinix = Pulumi.Equinix;
+        /// 
+        /// return await Deployment.RunAsync(() =&gt; 
+        /// {
+        ///     var raPolicy = Equinix.Fabric.GetRouteAggregation.Invoke(new()
+        ///     {
+        ///         Uuid = "&lt;uuid_of_route_aggregation&gt;",
+        ///     });
+        /// 
+        ///     return new Dictionary&lt;string, object?&gt;
+        ///     {
+        ///         ["id"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Id),
+        ///         ["type"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.Type),
+        ///         ["state"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.State),
+        ///         ["connectionsCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.ConnectionsCount),
+        ///         ["rulesCount"] = raPolicy.Apply(getRouteAggregationResult =&gt; getRouteAggregationResult.RulesCount),
+        ///     };
+        /// });
+        /// ```
         /// </summary>
         public static Output<GetRouteAggregationResult> Invoke(GetRouteAggregationInvokeArgs args, InvokeOutputOptions options)
             => global::Pulumi.Deployment.Instance.Invoke<GetRouteAggregationResult>("equinix:fabric/getRouteAggregation:getRouteAggregation", args ?? new GetRouteAggregationInvokeArgs(), options.WithDefaults());

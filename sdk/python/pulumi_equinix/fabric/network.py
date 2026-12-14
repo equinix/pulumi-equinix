@@ -538,6 +538,38 @@ class Network(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return Network(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            change: pulumi.Input[Optional[Union['NetworkChangeArgs', 'NetworkChangeArgsDict', 'outputs.NetworkChange']]] = None,
+            change_log: pulumi.Input[Optional[Union['NetworkChangeLogArgs', 'NetworkChangeLogArgsDict', 'outputs.NetworkChangeLog']]] = None,
+            connections_count: pulumi.Input[Optional[_builtins.int]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            location: pulumi.Input[Optional[Union['NetworkLocationArgs', 'NetworkLocationArgsDict', 'outputs.NetworkLocation']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['NetworkNotificationArgs', 'NetworkNotificationArgsDict', 'outputs.NetworkNotification']]]]] = None,
+            operation: pulumi.Input[Optional[Union['NetworkOperationArgs', 'NetworkOperationArgsDict', 'outputs.NetworkOperation']]] = None,
+            project: pulumi.Input[Optional[Union['NetworkProjectArgs', 'NetworkProjectArgsDict', 'outputs.NetworkProject']]] = None,
+            scope: pulumi.Input[Optional[_builtins.str]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["change"] = change
+        __props__["changeLog"] = change_log
+        __props__["connectionsCount"] = connections_count
+        __props__["href"] = href
+        __props__["location"] = location
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["operation"] = operation
+        __props__["project"] = project
+        __props__["scope"] = scope
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/network:Network', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def change(self) -> pulumi.Output['outputs.NetworkChange']:

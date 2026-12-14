@@ -816,6 +816,38 @@ class StreamSubscription(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return StreamSubscription(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            change_log: pulumi.Input[Optional[Union['StreamSubscriptionChangeLogArgs', 'StreamSubscriptionChangeLogArgsDict', 'outputs.StreamSubscriptionChangeLog']]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+            event_selector: pulumi.Input[Optional[Union['StreamSubscriptionEventSelectorArgs', 'StreamSubscriptionEventSelectorArgsDict', 'outputs.StreamSubscriptionEventSelector']]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            metric_selector: pulumi.Input[Optional[Union['StreamSubscriptionMetricSelectorArgs', 'StreamSubscriptionMetricSelectorArgsDict', 'outputs.StreamSubscriptionMetricSelector']]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            sink: pulumi.Input[Optional[Union['StreamSubscriptionSinkArgs', 'StreamSubscriptionSinkArgsDict', 'outputs.StreamSubscriptionSink']]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            stream_id: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['StreamSubscriptionTimeoutsArgs', 'StreamSubscriptionTimeoutsArgsDict', 'outputs.StreamSubscriptionTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["changeLog"] = change_log
+        __props__["description"] = description
+        __props__["enabled"] = enabled
+        __props__["eventSelector"] = event_selector
+        __props__["href"] = href
+        __props__["metricSelector"] = metric_selector
+        __props__["name"] = name
+        __props__["sink"] = sink
+        __props__["state"] = state
+        __props__["streamId"] = stream_id
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/streamSubscription:StreamSubscription', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter(name="changeLog")
     def change_log(self) -> pulumi.Output['outputs.StreamSubscriptionChangeLog']:

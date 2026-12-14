@@ -166,6 +166,12 @@ func (StreamState) ElementType() reflect.Type {
 	return reflect.TypeOf((*streamState)(nil)).Elem()
 }
 
+// StreamExists checks whether an existing Stream resource with the given ID exists.
+func StreamExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *StreamState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/stream:Stream", id, state, "", opts...)
+}
+
 type streamArgs struct {
 	// Customer-provided description of the stream resource
 	Description string `pulumi:"description"`

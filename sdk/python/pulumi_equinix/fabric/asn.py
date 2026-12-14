@@ -542,6 +542,40 @@ class Asn(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return Asn(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            assets: pulumi.Input[Optional[Sequence[pulumi.Input[Union['AsnAssetArgs', 'AsnAssetArgsDict', 'outputs.AsnAsset']]]]] = None,
+            change: pulumi.Input[Optional[Union['AsnChangeArgs', 'AsnChangeArgsDict', 'outputs.AsnChange']]] = None,
+            change_log: pulumi.Input[Optional[Union['AsnChangeLogArgs', 'AsnChangeLogArgsDict', 'outputs.AsnChangeLog']]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            location: pulumi.Input[Optional[Union['AsnLocationArgs', 'AsnLocationArgsDict', 'outputs.AsnLocation']]] = None,
+            number: pulumi.Input[Optional[_builtins.int]] = None,
+            ownership_challenge_details: pulumi.Input[Optional[Union['AsnOwnershipChallengeDetailsArgs', 'AsnOwnershipChallengeDetailsArgsDict', 'outputs.AsnOwnershipChallengeDetails']]] = None,
+            project: pulumi.Input[Optional[Union['AsnProjectArgs', 'AsnProjectArgsDict', 'outputs.AsnProject']]] = None,
+            range: pulumi.Input[Optional[_builtins.str]] = None,
+            rir_region: pulumi.Input[Optional[_builtins.str]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            timeouts: pulumi.Input[Optional[Union['AsnTimeoutsArgs', 'AsnTimeoutsArgsDict', 'outputs.AsnTimeouts']]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["assets"] = assets
+        __props__["change"] = change
+        __props__["changeLog"] = change_log
+        __props__["href"] = href
+        __props__["location"] = location
+        __props__["number"] = number
+        __props__["ownershipChallengeDetails"] = ownership_challenge_details
+        __props__["project"] = project
+        __props__["range"] = range
+        __props__["rirRegion"] = rir_region
+        __props__["state"] = state
+        __props__["timeouts"] = timeouts
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/asn:Asn', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def assets(self) -> pulumi.Output[Sequence['outputs.AsnAsset']]:

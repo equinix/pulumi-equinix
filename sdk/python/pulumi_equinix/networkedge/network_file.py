@@ -492,6 +492,30 @@ class NetworkFile(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return NetworkFile(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            byol: pulumi.Input[Optional[_builtins.bool]] = None,
+            content: pulumi.Input[Optional[_builtins.str]] = None,
+            device_type_code: pulumi.Input[Optional[_builtins.str]] = None,
+            file_name: pulumi.Input[Optional[_builtins.str]] = None,
+            metro_code: pulumi.Input[Optional[Union[_builtins.str, '_root_enums.Metro']]] = None,
+            process_type: pulumi.Input[Optional[Union[_builtins.str, 'FileType']]] = None,
+            self_managed: pulumi.Input[Optional[_builtins.bool]] = None,
+            status: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["byol"] = byol
+        __props__["content"] = content
+        __props__["deviceTypeCode"] = device_type_code
+        __props__["fileName"] = file_name
+        __props__["metroCode"] = metro_code
+        __props__["processType"] = process_type
+        __props__["selfManaged"] = self_managed
+        __props__["status"] = status
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:networkedge/networkFile:NetworkFile', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def byol(self) -> pulumi.Output[_builtins.bool]:

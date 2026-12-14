@@ -793,6 +793,38 @@ class ServiceToken(pulumi.CustomResource):
         __props__.__dict__["uuid"] = uuid
         return ServiceToken(resource_name, opts=opts, __props__=__props__)
 
+    @staticmethod
+    def exists(id: pulumi.Input[str],
+            opts: Optional[pulumi.ResourceOptions] = None,
+            accounts: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceTokenAccountArgs', 'ServiceTokenAccountArgsDict', 'outputs.ServiceTokenAccount']]]]] = None,
+            change_logs: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceTokenChangeLogArgs', 'ServiceTokenChangeLogArgsDict', 'outputs.ServiceTokenChangeLog']]]]] = None,
+            description: pulumi.Input[Optional[_builtins.str]] = None,
+            expiration_date_time: pulumi.Input[Optional[_builtins.str]] = None,
+            href: pulumi.Input[Optional[_builtins.str]] = None,
+            issuer_side: pulumi.Input[Optional[_builtins.str]] = None,
+            name: pulumi.Input[Optional[_builtins.str]] = None,
+            notifications: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceTokenNotificationArgs', 'ServiceTokenNotificationArgsDict', 'outputs.ServiceTokenNotification']]]]] = None,
+            project: pulumi.Input[Optional[Union['ServiceTokenProjectArgs', 'ServiceTokenProjectArgsDict', 'outputs.ServiceTokenProject']]] = None,
+            service_token_connections: pulumi.Input[Optional[Sequence[pulumi.Input[Union['ServiceTokenServiceTokenConnectionArgs', 'ServiceTokenServiceTokenConnectionArgsDict', 'outputs.ServiceTokenServiceTokenConnection']]]]] = None,
+            state: pulumi.Input[Optional[_builtins.str]] = None,
+            type: pulumi.Input[Optional[_builtins.str]] = None,
+            uuid: pulumi.Input[Optional[_builtins.str]] = None) -> pulumi.Output[bool]:
+        __props__: dict = {}
+        __props__["accounts"] = accounts
+        __props__["changeLogs"] = change_logs
+        __props__["description"] = description
+        __props__["expirationDateTime"] = expiration_date_time
+        __props__["href"] = href
+        __props__["issuerSide"] = issuer_side
+        __props__["name"] = name
+        __props__["notifications"] = notifications
+        __props__["project"] = project
+        __props__["serviceTokenConnections"] = service_token_connections
+        __props__["state"] = state
+        __props__["type"] = type
+        __props__["uuid"] = uuid
+        return pulumi.runtime.exists_resource(None, 'equinix:fabric/serviceToken:ServiceToken', id, __props__, opts or pulumi.ResourceOptions())
+
     @_builtins.property
     @pulumi.getter
     def accounts(self) -> pulumi.Output[Sequence['outputs.ServiceTokenAccount']]:

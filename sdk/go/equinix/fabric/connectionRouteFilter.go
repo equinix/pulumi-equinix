@@ -146,6 +146,12 @@ func (ConnectionRouteFilterState) ElementType() reflect.Type {
 	return reflect.TypeOf((*connectionRouteFilterState)(nil)).Elem()
 }
 
+// ConnectionRouteFilterExists checks whether an existing ConnectionRouteFilter resource with the given ID exists.
+func ConnectionRouteFilterExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ConnectionRouteFilterState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("equinix:fabric/connectionRouteFilter:ConnectionRouteFilter", id, state, "", opts...)
+}
+
 type connectionRouteFilterArgs struct {
 	// Equinix Assigned UUID of the Equinix Connection to attach the Route Filter Policy to
 	ConnectionId string `pulumi:"connectionId"`

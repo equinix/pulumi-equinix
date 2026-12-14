@@ -39,8 +39,7 @@ namespace Pulumi.Equinix.Fabric
         ///         ["name"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Name),
         ///         ["scope"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Scope),
         ///         ["type"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Type),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
         ///     };
@@ -78,8 +77,7 @@ namespace Pulumi.Equinix.Fabric
         ///         ["name"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Name),
         ///         ["scope"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Scope),
         ///         ["type"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Type),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
         ///     };
@@ -117,8 +115,7 @@ namespace Pulumi.Equinix.Fabric
         ///         ["name"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Name),
         ///         ["scope"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Scope),
         ///         ["type"] = networkDataName.Apply(getNetworkResult =&gt; getNetworkResult.Type),
-        ///         ["region"] = .Select(location =&gt; 
-        ///         {
+        ///         ["region"] = .Select(location =&gt; {
         ///             return location.Region;
         ///         }).ToList(),
         ///     };
