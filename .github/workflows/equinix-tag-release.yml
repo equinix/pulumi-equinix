@@ -44,17 +44,27 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # Tags pushed with GITHUB_TOKEN don't trigger other workflows, so push with the bot token.
+      # Tags pushed with GITHUB_TOKEN don't trigger other workflows, so push with a GitHub App token.
+      - name: Create GitHub App token
+        if: steps.semantic_release.outputs.new_release_published == 'true'
+        uses: actions/create-github-app-token@29824e69f54612133e76f7eaac726eef6c875baf # v2.2.1
+        id: app-auth
+        with:
+          app-id: ${{ secrets.PULUMI_PROVIDER_AUTOMATION_APP_ID }}
+          private-key: ${{ secrets.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+
       - name: Push release tag
         if: steps.semantic_release.outputs.new_release_published == 'true'
         env:
-          BOT_TOKEN: ${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}
+          APP_TOKEN: ${{ steps.app-auth.outputs.token }}
           TAG: ${{ steps.semantic_release.outputs.new_release_git_tag }}
           SHA: ${{ steps.semantic_release.outputs.new_release_git_head }}
           REPO: ${{ github.repository }}
         run: |
           git tag "$TAG" "$SHA"
-          git push "https://pulumi-bot:${BOT_TOKEN}@github.com/${REPO}" "refs/tags/${TAG}"
+          git push "https://x-access-token:${APP_TOKEN}@github.com/${REPO}" "refs/tags/${TAG}"
           echo "Pushed ${TAG} (${SHA})" >> "$GITHUB_STEP_SUMMARY"
 
       - name: No release needed
