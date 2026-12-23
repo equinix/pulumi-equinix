@@ -32,6 +32,12 @@ publish:
 
 # Disables a pulumi-internal-only step for running create_docs_build during the release
 publishRegistry: false
+# Authenticate with a GitHub App. The generated workflows read the secrets
+# PULUMI_PROVIDER_AUTOMATION_APP_ID and PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY.
+# NOTE: pulumi-labs/ci-mgmt still emits PULUMI_PROVIDER_AUTOMATION_TOKEN / PULUMI_BOT_TOKEN in
+# build_sdk.yml, resync-build.yml, upgrade-bridge.yml and upgrade-provider.yml. Those files carry
+# "MANUAL EDIT" comments. `make ci-mgmt` reverts them. Re-apply them or fix the templates upstream.
+# pulumi/ci-mgmt skips workflow generation for third-party repos, so do not use it.
 github-app:
-    enabled: false
+    enabled: true
 mise-version: 2026.3.7
